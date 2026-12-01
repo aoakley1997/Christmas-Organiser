@@ -673,12 +673,13 @@
     "url": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/lord-mayor-s-christmas-carols",
     "price": 8.5,
     "verification": "Council confirmed; sold out",
-    "photo": "",
+    "photo": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/events,-arts-and-culture/images/2025.12.06_LordMayor'sChristmasCarols-36-(1).jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A seasonal carols gathering at Riverstage, Brisbane. Sold out; resale may be available. Gates 4pm, show 7–9pm. Free livestream at Roma Street Parkland."
+    "summary": "A seasonal carols gathering at Riverstage, Brisbane. Sold out; resale may be available. Gates 4pm, show 7–9pm. Free livestream at Roma Street Parkland.",
+    "photoSource": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/lord-mayor-s-christmas-carols"
   },
   {
     "id": "magic-circus-christmas-show",
@@ -786,7 +787,8 @@
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
     "verification": "Official South Bank program; check availability",
-    "photo": ""
+    "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6afa52de127635be5f6edf2c_DR_20251203_Elves_005.avif",
+    "photoSource": "https://www.visitsouthbank.com.au/events/the-giant-elves"
   },
   {
     "id": "caboolture-christmas-carols",
@@ -853,12 +855,13 @@
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/kelvin-grove-community-carols-and-christmas-markets/213440367",
     "verification": "Council confirmed",
-    "photo": "",
+    "photo": "https://www.brisbane.qld.gov.au/content/brisbanecitycouncil/home/events/kelvin-grove-community-carols-and-christmas-markets/213440367/images/DgDLBRU6le3osu-ws4J59Qtw.jpg",
     "postcode": "4059",
     "lat": -27.448,
     "lon": 153.01,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A seasonal carols gathering at QUT Kelvin Grove. 4–7:30pm; food, stalls and performances."
+    "summary": "A seasonal carols gathering at QUT Kelvin Grove. 4–7:30pm; food, stalls and performances.",
+    "photoSource": "https://www.brisbane.qld.gov.au/events/kelvin-grove-community-carols-and-christmas-markets/213440367"
   },
   {
     "id": "light-up-carols",
@@ -1271,7 +1274,8 @@
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
     "verification": "Official South Bank program; check availability",
-    "photo": ""
+    "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6afe2e3db086e0e07201041e_DR_20261028_SB_XMASELVES_019.avif",
+    "photoSource": "https://www.visitsouthbank.com.au/events/elf-academy"
   },
   {
     "id": "elf-adventure",
@@ -1289,7 +1293,8 @@
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
     "verification": "Official South Bank program; check availability",
-    "photo": ""
+    "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6afa569785a30628be1ac580_DR_20261028_SB_XMASELVES_004.avif",
+    "photoSource": "https://www.visitsouthbank.com.au/events/elf-adventure-trail"
   },
   {
     "id": "enchanted-christmas-twilight-event",
@@ -1374,12 +1379,13 @@
     "url": "https://www.moretonbay.qld.gov.au/Events/Murrumba-Christmas-Spectacular",
     "price": 0,
     "verification": "Council published calendar",
-    "photo": "",
+    "photo": "https://www.moretonbay.qld.gov.au/files/assets/public/v/1/events/christmas-ensemble.jpg?w=1200",
     "postcode": "4503",
     "lat": -27.2664,
     "lon": 153.0049,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Free community Christmas celebration with festive entertainment, 4–8pm."
+    "summary": "Free community Christmas celebration with festive entertainment, 4–8pm.",
+    "photoSource": "https://www.moretonbay.qld.gov.au/Events/Murrumba-Christmas-Spectacular"
   },
   {
     "id": "grinch",
