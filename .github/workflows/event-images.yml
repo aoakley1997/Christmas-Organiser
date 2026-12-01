@@ -1,0 +1,24 @@
+name: Populate event images
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/enrich_images.py
+      - .github/workflows/event-images.yml
+permissions:
+  contents: write
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/enrich_images.py
+      - run: |
+          git config user.name "Christmas Together image importer"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add events-v27.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Populate matching event preview images"
+            git push
+          fi
