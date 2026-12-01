@@ -27,7 +27,7 @@ path=Path('events-v27.json')
 events=json.loads(path.read_text())
 urls={e['url'] for e in events if e.get('url','').startswith('https://') and not e.get('photo')}
 with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-    results=dict(zip(urls,pool.map(fetch,urls))) if False else dict(zip(sorted(urls),pool.map(fetch,sorted(urls))))
+    results=dict(zip(sorted(urls),pool.map(fetch,sorted(urls))))
 count=0
 for e in events:
     result=results.get(e.get('url'))
