@@ -193,5 +193,61 @@
     "price": null,
     "verification": "Needs organiser confirmation",
     "photo": ""
+  },
+  {
+    "id": "shopping-chermside",
+    "name": "Westfield Chermside Christmas shopping",
+    "category": "Shopping",
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "location": "Chermside, Brisbane",
+    "description": "Overnight trading is legally permitted 23–24 December, until 6pm Christmas Eve. Actual centre and store hours require confirmation.",
+    "url": "https://www.westfield.com.au/chermside/opening-hours",
+    "source": "https://www.business.qld.gov.au/running-business/marketing-sales/trading-hours/hours/christmas",
+    "price": 0,
+    "verification": "Permitted hours only; actual festive hours unconfirmed",
+    "photo": ""
+  },
+  {
+    "id": "shopping-mtgravatt",
+    "name": "Westfield Mt Gravatt (Garden City) Christmas shopping",
+    "category": "Shopping",
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "location": "Upper Mount Gravatt, Brisbane",
+    "description": "Overnight trading is legally permitted 23–24 December, until 6pm Christmas Eve. Actual centre and store hours require confirmation.",
+    "url": "https://www.westfield.com.au/mtgravatt/opening-hours",
+    "source": "https://www.business.qld.gov.au/running-business/marketing-sales/trading-hours/hours/christmas",
+    "price": 0,
+    "verification": "Permitted hours only; actual festive hours unconfirmed",
+    "photo": ""
+  },
+  {
+    "id": "shopping-carindale",
+    "name": "Westfield Carindale Christmas shopping",
+    "category": "Shopping",
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "location": "Carindale, Brisbane",
+    "description": "Extended trading is legally permitted 18–23 December until midnight; this is not a confirmed centre schedule. Check the centre before visiting.",
+    "url": "https://www.westfield.com.au/carindale/opening-hours",
+    "source": "https://www.business.qld.gov.au/running-business/marketing-sales/trading-hours/hours/christmas",
+    "price": 0,
+    "verification": "Permitted hours only; actual festive hours unconfirmed",
+    "photo": ""
+  },
+  {
+    "id": "shopping-northlakes",
+    "name": "Westfield North Lakes Christmas shopping",
+    "category": "Shopping",
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "location": "North Lakes, Queensland",
+    "description": "22–23 December: 9am–9pm; 24 December: 8am–6pm. Other dates vary; see centre schedule.",
+    "url": "https://www.westfield.com.au/northlakes/news/1TSrVUOevvBrQKTgpro6tf/christmas-opening-hours",
+    "source": "https://www.business.qld.gov.au/running-business/marketing-sales/trading-hours/hours/christmas",
+    "price": 0,
+    "verification": "Centre schedule published; individual stores vary",
+    "photo": ""
   }
 ]
