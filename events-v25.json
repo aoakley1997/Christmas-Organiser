@@ -14,7 +14,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive light experience at King George Square, Brisbane. City Christmas tree."
   },
   {
     "id": "christmas-actually",
@@ -31,7 +32,8 @@
     "postcode": "4005",
     "lat": -27.467,
     "lon": 153.047,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at Brisbane Powerhouse, New Farm. Festive music performance; check session times."
   },
   {
     "id": "christmas-artist-market",
@@ -48,7 +50,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at ARTtime Gallery, Ipswich. Daily artist market through December."
   },
   {
     "id": "christmas-tiny-doors",
@@ -65,7 +68,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Queen Street Mall, Brisbane. Find 16 miniature festive doors throughout the city."
   },
   {
     "id": "ahmets",
@@ -82,7 +86,8 @@
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive dining experience at Ahmet's, South Bank. Festive dining throughout December."
   },
   {
     "id": "letters-to-santa",
@@ -99,7 +104,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Ipswich Libraries. Post a letter to Santa during opening hours."
   },
   {
     "id": "parkside-plates-festive-entertaining",
@@ -116,7 +122,8 @@
     "postcode": "4152",
     "lat": -27.49,
     "lon": 153.1,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive workshop at Preston Road Park, Carina. 5–6:30pm festive food workshop; book ahead."
   },
   {
     "id": "garden",
@@ -133,7 +140,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive light experience at Roma Street Parkland, Brisbane. Illuminated garden trail; tickets required."
   },
   {
     "id": "christmas-in-the-valley",
@@ -150,7 +158,8 @@
     "postcode": "4006",
     "lat": -27.45,
     "lon": 153.04,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A community Christmas celebration at Valley Malls, Fortitude Valley. Roving performers, 3–6pm."
   },
   {
     "id": "cirque-du-sleigh",
@@ -167,7 +176,8 @@
     "postcode": "4005",
     "lat": -27.467,
     "lon": 153.047,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at Brisbane Powerhouse, New Farm. Festive circus; check performance dates."
   },
   {
     "id": "heritage",
@@ -184,7 +194,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Heritage Lanes, Brisbane. City Christmas market."
   },
   {
     "id": "top-of-town-christmas-shopping-night",
@@ -201,7 +212,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas shopping opportunity at Ipswich Central. Late-night local shopping."
   },
   {
     "id": "brisstyle",
@@ -218,7 +230,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at King George Square. Twilight market, 4–9pm."
   },
   {
     "id": "christmas-on-queen",
@@ -235,7 +248,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at Queen Street Mall, Brisbane. Roving entertainment 11am–3pm and 4–8pm; check further dates."
   },
   {
     "id": "cityhall",
@@ -252,7 +266,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive light experience at King George Square, Brisbane. Christmas projections on City Hall."
   },
   {
     "id": "eat-street-northshore-christmas",
@@ -269,7 +284,8 @@
     "postcode": "4007",
     "lat": -27.438,
     "lon": 153.066,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive dining experience at Hamilton, Brisbane. Festive food, live music and Santa, 4–10pm; further sessions on source."
   },
   {
     "id": "femme-follies-christmas",
@@ -286,7 +302,8 @@
     "postcode": "4006",
     "lat": -27.45,
     "lon": 153.04,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at The Wickham, Fortitude Valley. 7pm performance; from $34.90."
   },
   {
     "id": "gumtreekids-christmas-wonderland",
@@ -303,7 +320,8 @@
     "postcode": "4116",
     "lat": -27.62,
     "lon": 153.05,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Calamvale District Park. Sensory play, 10–11.30am."
   },
   {
     "id": "starz-christmas-spectacular",
@@ -320,7 +338,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at Queen Street Mall. Shows 5, 6 and 7pm; also 11 and 18–23 December."
   },
   {
     "id": "terraces-by-twilight",
@@ -337,7 +356,8 @@
     "postcode": "4064",
     "lat": -27.46,
     "lon": 152.996,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A community Christmas celebration at Paddington, Brisbane. Late-night shopping, stalls and carols, 5–9pm."
   },
   {
     "id": "greatest",
@@ -354,7 +374,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "Seasonal live entertainment at Queen Street Mall Stage. Family musical show at noon and 1pm; further weekday dates on source."
   },
   {
     "id": "west-end-christmas-twilight-market",
@@ -371,7 +392,8 @@
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Davies Park, West End. 4–10pm festive market."
   },
   {
     "id": "banyo-community-christmas-carols",
@@ -388,7 +410,8 @@
     "postcode": "4014",
     "lat": -27.37,
     "lon": 153.08,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Banyo Memorial Park. Community festivities 2–6pm, big band 4–5pm."
   },
   {
     "id": "booval-fair-christmas-cheer",
@@ -405,7 +428,8 @@
     "postcode": "4304",
     "lat": -27.61,
     "lon": 152.79,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Booval Fair. Santa parade from 10am."
   },
   {
     "id": "christmas-movies-in-the-park",
@@ -422,7 +446,8 @@
     "postcode": "4179",
     "lat": -27.454,
     "lon": 153.186,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas movie experience at Little Bayside Park, Manly. 6–7:40pm outdoor movie."
   },
   {
     "id": "logan",
@@ -435,7 +460,8 @@
     "url": "https://www.logan.qld.gov.au/",
     "price": null,
     "verification": "Needs organiser confirmation",
-    "photo": ""
+    "photo": "",
+    "summary": "A seasonal carols gathering at Logan, Queensland. Community Christmas concert."
   },
   {
     "id": "flagstone",
@@ -452,7 +478,8 @@
     "postcode": "4280",
     "lat": -27.82,
     "lon": 152.99,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Flagstone, Queensland. Community carols and markets."
   },
   {
     "id": "gasworks-christmas-market",
@@ -469,7 +496,8 @@
     "postcode": "4006",
     "lat": -27.45,
     "lon": 153.04,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Gasworks Plaza, Newstead. Christmas market; check hours."
   },
   {
     "id": "handmade-expo-christmas-extravaganza",
@@ -486,7 +514,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Nicholas Street Precinct, Ipswich. Morning artisan market."
   },
   {
     "id": "hops-harmony-christmas-singalong",
@@ -503,7 +532,8 @@
     "postcode": "4074",
     "lat": -27.54,
     "lon": 152.94,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at Jindalee Hotel. 7pm singalong."
   },
   {
     "id": "jan-powers-christmas-farmers-market",
@@ -520,7 +550,8 @@
     "postcode": "4179",
     "lat": -27.454,
     "lon": 153.186,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Little Bayside Park, Manly. 6am–noon; check second session."
   },
   {
     "id": "sandgate",
@@ -537,7 +568,8 @@
     "postcode": "4017",
     "lat": -27.32,
     "lon": 153.069,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A community Christmas celebration at Sandgate, Queensland. Community Christmas festival."
   },
   {
     "id": "carols-livestream",
@@ -554,7 +586,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Roma Street Parkland Amphitheatre. Gates 6pm; livestream 7–9pm. No registration."
   },
   {
     "id": "carols",
@@ -571,7 +604,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Riverstage, Brisbane. Sold out; resale may be available. Gates 4pm, show 7–9pm. Free livestream at Roma Street Parkland."
   },
   {
     "id": "magic-circus-christmas-show",
@@ -588,7 +622,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at Queen Street Mall. Magic and circus at noon and 1pm; further weekend sessions on source."
   },
   {
     "id": "northlakes",
@@ -605,7 +640,8 @@
     "postcode": "4509",
     "lat": -27.24,
     "lon": 153.02,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at North Lakes, Queensland. Community carols."
   },
   {
     "id": "nundah-christmas-twilight-market",
@@ -622,7 +658,8 @@
     "postcode": "4012",
     "lat": -27.402,
     "lon": 153.06,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Station Street, Nundah. 4–10pm."
   },
   {
     "id": "santa-in-the-park",
@@ -639,7 +676,8 @@
     "postcode": "4179",
     "lat": -27.454,
     "lon": 153.186,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Little Bayside Park, Manly. From 3pm."
   },
   {
     "id": "souljams-christmas-edition",
@@ -656,7 +694,8 @@
     "postcode": "4006",
     "lat": -27.45,
     "lon": 153.04,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at The Brightside, Fortitude Valley. From 4pm; ticketed."
   },
   {
     "id": "caboolture-christmas-carols",
@@ -673,7 +712,8 @@
     "postcode": "4510",
     "lat": -27.085,
     "lon": 152.95,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Caboolture. Community carols; check event details."
   },
   {
     "id": "rocks",
@@ -690,7 +730,8 @@
     "postcode": "4074",
     "lat": -27.54,
     "lon": 152.94,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Rocks Riverside Park, Seventeen Mile Rocks. Outdoor community carols."
   },
   {
     "id": "centenary",
@@ -707,7 +748,8 @@
     "postcode": "4074",
     "lat": -27.54,
     "lon": 152.94,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Middle Park. Local community carols."
   },
   {
     "id": "kelvin-grove-carols",
@@ -724,7 +766,8 @@
     "postcode": "4059",
     "lat": -27.448,
     "lon": 153.01,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at QUT Kelvin Grove. 4–7:30pm; food, stalls and performances."
   },
   {
     "id": "light-up-carols",
@@ -741,7 +784,8 @@
     "postcode": "4005",
     "lat": -27.467,
     "lon": 153.047,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at New Farm Park. 5:30–7:30pm."
   },
   {
     "id": "orion-christmas-markets",
@@ -763,7 +807,8 @@
     "postcode": "4300",
     "lat": -27.67,
     "lon": 152.9,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Orion Springfield Central. 9am–4pm; also on 13 and 20 December."
   },
   {
     "id": "pine-mountain",
@@ -780,7 +825,8 @@
     "postcode": "4306",
     "lat": -27.54,
     "lon": 152.71,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Pine Mountain, Ipswich. Community carols in the park."
   },
   {
     "id": "nightmare",
@@ -797,7 +843,8 @@
     "postcode": "4173",
     "lat": -27.474,
     "lon": 153.13,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas movie experience at Tingalpa. Festive movie experience."
   },
   {
     "id": "valley2",
@@ -814,7 +861,8 @@
     "postcode": "4006",
     "lat": -27.45,
     "lon": 153.04,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "Seasonal live entertainment at Fortitude Valley. Roving performers, 3–6pm."
   },
   {
     "id": "wharf",
@@ -831,7 +879,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Queen's Wharf, Brisbane. Festive market stalls."
   },
   {
     "id": "nutcracker",
@@ -848,7 +897,8 @@
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at QPAC, South Brisbane. Festive ballet; check individual performances."
   },
   {
     "id": "qso",
@@ -865,7 +915,8 @@
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at South Bank. Queensland Symphony Orchestra festive concerts; check performance dates."
   },
   {
     "id": "bush",
@@ -882,7 +933,8 @@
     "postcode": "4069",
     "lat": -27.49,
     "lon": 152.91,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A community Christmas celebration at Brookfield. Australian-style community Christmas celebration."
   },
   {
     "id": "curious-artisan-makers-market",
@@ -895,7 +947,8 @@
     "price": null,
     "url": "https://brisbanemumsgroup.com.au/whats-on/",
     "verification": "Listed by event guide; confirm with organiser",
-    "photo": ""
+    "photo": "",
+    "summary": "A Christmas market at Brisbane. Artisan market; check venue."
   },
   {
     "id": "jimboomba",
@@ -912,7 +965,8 @@
     "postcode": "4280",
     "lat": -27.82,
     "lon": 152.99,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A community Christmas celebration at Jimboomba, Queensland. Community festival."
   },
   {
     "id": "kallangur",
@@ -929,7 +983,8 @@
     "postcode": "4503",
     "lat": -27.25,
     "lon": 152.99,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Kallangur. Twilight markets on selected dates; check schedule."
   },
   {
     "id": "rosewood",
@@ -946,7 +1001,8 @@
     "postcode": "4340",
     "lat": -27.64,
     "lon": 152.59,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Rosewood, Ipswich. Community Christmas singing."
   },
   {
     "id": "cleveland-santa",
@@ -963,7 +1019,8 @@
     "postcode": "4163",
     "lat": -27.526,
     "lon": 153.267,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Cleveland Central. Santa visits on selected dates; consult schedule."
   },
   {
     "id": "st-nicholas-precinct",
@@ -980,7 +1037,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive light experience at Nicholas Street Precinct, Ipswich. Light installation 6.30–9.30pm; lower sensory evening 14 December 6–9pm."
   },
   {
     "id": "christmas-carol-qpac",
@@ -997,7 +1055,8 @@
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at QPAC, South Brisbane. Stage adaptation of the festive classic."
   },
   {
     "id": "bribie-boat",
@@ -1014,7 +1073,8 @@
     "postcode": "4507",
     "lat": -27.065,
     "lon": 153.15,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive light experience at Bribie Island. Decorated boats on the water."
   },
   {
     "id": "carols-on-the-corner",
@@ -1031,7 +1091,8 @@
     "postcode": "4304",
     "lat": -27.61,
     "lon": 152.79,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Ipswich Uniting Church, Booval. Community carols."
   },
   {
     "id": "christmas-art-and-craft-exhibition",
@@ -1048,7 +1109,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Firestation 101, Ipswich. 9am–2pm."
   },
   {
     "id": "hyper-concert",
@@ -1065,7 +1127,8 @@
     "postcode": "4129",
     "lat": -27.69,
     "lon": 153.19,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "Seasonal live entertainment at Hyperdome, Loganholme. Festive concert at the shopping centre."
   },
   {
     "id": "enchanted-christmas-twilight-event",
@@ -1082,7 +1145,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A community Christmas celebration at Ipswich Showgrounds. From 4pm; rides, market and carols."
   },
   {
     "id": "gailes-community-christmas",
@@ -1099,7 +1163,8 @@
     "postcode": "4300",
     "lat": -27.67,
     "lon": 152.9,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Camira Friends and Neighbours Hall. Animals, face painting and Christmas music."
   },
   {
     "id": "hope-house-christmas-event",
@@ -1116,7 +1181,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Leichhardt, Ipswich. Community celebration."
   },
   {
     "id": "murrumba",
@@ -1133,7 +1199,8 @@
     "postcode": "4503",
     "lat": -27.25,
     "lon": 152.99,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Murrumba Downs, Queensland. Christmas celebrations."
   },
   {
     "id": "grinch",
@@ -1150,7 +1217,8 @@
     "postcode": "4078",
     "lat": -27.62,
     "lon": 152.97,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Forest Lake. Photo sessions on selected dates."
   },
   {
     "id": "southbank",
@@ -1167,7 +1235,8 @@
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Little Stanley Street, South Brisbane. Festive gifts and local makers."
   },
   {
     "id": "springfield-carols",
@@ -1184,7 +1253,8 @@
     "postcode": "4300",
     "lat": -27.67,
     "lon": 152.9,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Brighton Homes Arena. From 5pm, music, food stalls and fireworks."
   },
   {
     "id": "the-holiday-in-concert",
@@ -1197,7 +1267,8 @@
     "price": null,
     "url": "https://brisbanemumsgroup.com.au/whats-on/",
     "verification": "Listed by event guide; confirm with organiser",
-    "photo": ""
+    "photo": "",
+    "summary": "A seasonal performance at Brisbane. Festive film concert; check sessions and venue."
   },
   {
     "id": "carols-by-candlelight",
@@ -1214,7 +1285,8 @@
     "postcode": "4301",
     "lat": -27.65,
     "lon": 152.85,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Kruger Baptist Church, Redbank. Community carols."
   },
   {
     "id": "sandstone",
@@ -1231,7 +1303,8 @@
     "postcode": "4511",
     "lat": -27.08,
     "lon": 153.13,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A community Christmas celebration at Sandstone Point Hotel. Waterfront festive carnival."
   },
   {
     "id": "cleveland-market",
@@ -1248,7 +1321,8 @@
     "postcode": "4163",
     "lat": -27.526,
     "lon": 153.267,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Cleveland. Christmas market stalls."
   },
   {
     "id": "redbank",
@@ -1265,7 +1339,8 @@
     "postcode": "4301",
     "lat": -27.65,
     "lon": 152.85,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Redbank Plains. Local festive concert."
   },
   {
     "id": "redcliffe",
@@ -1282,7 +1357,8 @@
     "postcode": "4020",
     "lat": -27.23,
     "lon": 153.115,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Redcliffe Parade, Redcliffe. Seaside festive market."
   },
   {
     "id": "redcliffe-peninsula-christmas-carols",
@@ -1299,7 +1375,8 @@
     "postcode": "4020",
     "lat": -27.23,
     "lon": 153.115,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Redcliffe. Community carols."
   },
   {
     "id": "whitehill",
@@ -1316,7 +1393,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Raceview. Community Christmas carols."
   },
   {
     "id": "santa-visits-yamanto-central",
@@ -1333,7 +1411,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Yamanto Central. Festive workshops and Santa; check sessions."
   },
   {
     "id": "govhouse",
@@ -1350,7 +1429,8 @@
     "postcode": "4064",
     "lat": -27.46,
     "lon": 152.996,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Government House, Paddington. Free festive concert; check entry requirements."
   },
   {
     "id": "shingle",
@@ -1367,7 +1447,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Shingle Inn, Brisbane City Hall. Family festive experience; bookings may be required."
   },
   {
     "id": "goodna-community-christmas-bbq",
@@ -1384,7 +1465,8 @@
     "postcode": "4300",
     "lat": -27.67,
     "lon": 152.9,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at 15 Kingsford Street, Goodna. Community BBQ with games and music."
   },
   {
     "id": "rydges",
@@ -1401,7 +1483,8 @@
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive dining experience at Rydges South Bank. Rooftop Christmas celebration."
   },
   {
     "id": "uptown",
@@ -1418,7 +1501,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas shopping opportunity at Queen Street Mall, Brisbane. 18 Dec 9am–9pm; 21–23 Dec 9am–7pm; Christmas Eve 9am–5.30pm. Individual stores vary."
   },
   {
     "id": "candlelight-christmas-classics",
@@ -1435,7 +1519,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at St Mary's Catholic Church, Woodend. 8pm ticketed concert."
   },
   {
     "id": "dayboro-up-late",
@@ -1452,7 +1537,8 @@
     "postcode": "4521",
     "lat": -27.2,
     "lon": 152.82,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas shopping opportunity at Dayboro. Evening local shopping."
   },
   {
     "id": "logan-museum",
@@ -1469,7 +1555,8 @@
     "postcode": "4114",
     "lat": -27.64,
     "lon": 153.11,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Living Museum of Logan. Festive activities at the museum."
   },
   {
     "id": "hyperdome",
@@ -1486,7 +1573,8 @@
     "postcode": "4129",
     "lat": -27.69,
     "lon": 153.19,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas shopping opportunity at Loganholme. Extended Christmas trading; Christmas Eve 9am–6pm. Check individual stores."
   },
   {
     "id": "ipswich-christmas-lights-tours",
@@ -1503,7 +1591,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A festive light experience at Ipswich. Coach tour 6.30–9pm; bookings essential."
   },
   {
     "id": "queensplaza",
@@ -1520,7 +1609,8 @@
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas shopping opportunity at QueensPlaza, Brisbane. Extended festive trading; see published centre schedule."
   },
   {
     "id": "spirit",
@@ -1537,7 +1627,8 @@
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at QPAC, South Brisbane. Festive stage concert."
   },
   {
     "id": "shopping-carindale",
@@ -1555,7 +1646,8 @@
     "postcode": "4152",
     "lat": -27.49,
     "lon": 153.1,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas shopping opportunity at Carindale, Brisbane. Extended trading is legally permitted 18–23 December until midnight; this is not a confirmed centre schedule. Check the centre before visiting."
   },
   {
     "id": "shopping-chermside",
@@ -1573,7 +1665,8 @@
     "postcode": "4032",
     "lat": -27.385,
     "lon": 153.033,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas shopping opportunity at Chermside, Brisbane. Overnight trading is legally permitted 23–24 December, until 6pm Christmas Eve. Actual centre and store hours require confirmation."
   },
   {
     "id": "shopping-mtgravatt",
@@ -1591,7 +1684,8 @@
     "postcode": "4122",
     "lat": -27.56,
     "lon": 153.08,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas shopping opportunity at Upper Mount Gravatt, Brisbane. Overnight trading is legally permitted 23–24 December, until 6pm Christmas Eve. Actual centre and store hours require confirmation."
   },
   {
     "id": "shopping-northlakes",
@@ -1609,7 +1703,8 @@
     "postcode": "4509",
     "lat": -27.24,
     "lon": 153.02,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas shopping opportunity at North Lakes, Queensland. 22–23 December: 9am–9pm; 24 December: 8am–6pm. Other dates vary; see centre schedule."
   },
   {
     "id": "you-me-and-the-community-christmas",
@@ -1626,7 +1721,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A family Christmas activity at Ipswich Central. Community celebration."
   },
   {
     "id": "bayside",
@@ -1643,7 +1739,8 @@
     "postcode": "4179",
     "lat": -27.454,
     "lon": 153.186,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal carols gathering at Wynnum / Manly. Bayside community carols."
   },
   {
     "id": "youth-ballet",
@@ -1660,7 +1757,8 @@
     "postcode": "4005",
     "lat": -27.467,
     "lon": 153.047,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A seasonal performance at Brisbane Powerhouse. Youth ballet Christmas performances."
   },
   {
     "id": "dulmur-first-nations-marketplace",
@@ -1677,7 +1775,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Queens Park, Ipswich. First Nations artisan market."
   },
   {
     "id": "kiwi",
@@ -1690,7 +1789,8 @@
     "url": "https://www.logan.qld.gov.au/",
     "price": null,
     "verification": "Needs organiser confirmation",
-    "photo": ""
+    "photo": "",
+    "summary": "A seasonal carols gathering at Logan, Queensland. Community Christmas carols."
   },
   {
     "id": "orion-lagoon-dive-in-grinch",
@@ -1707,7 +1807,8 @@
     "postcode": "4300",
     "lat": -27.67,
     "lon": 152.9,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas movie experience at Orion Lagoon, Springfield Central. Free screening of The Grinch at 6.30pm or sundown."
   },
   {
     "id": "pine-rivers",
@@ -1720,7 +1821,8 @@
     "url": "https://kidsonthecoast.com.au/guides/christmas-events-for-kids-and-families-in-brisbane-2026/",
     "price": null,
     "verification": "Directory listing; confirm with organiser",
-    "photo": ""
+    "photo": "",
+    "summary": "A seasonal carols gathering at Pine Rivers. Local Christmas carols."
   },
   {
     "id": "royal-ballet-nutcracker-screening",
@@ -1737,7 +1839,8 @@
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas movie experience at Studio 188, Ipswich. 3:30pm and 7:30pm screenings."
   },
   {
     "id": "orion-twilight-christmas-markets",
@@ -1754,6 +1857,7 @@
     "postcode": "4300",
     "lat": -27.67,
     "lon": 152.9,
-    "geoAccuracy": "Approximate suburb centre"
+    "geoAccuracy": "Approximate suburb centre",
+    "summary": "A Christmas market at Orion Springfield Central. Last-minute festive gifts."
   }
 ]
