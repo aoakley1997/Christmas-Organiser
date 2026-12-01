@@ -1,4 +1,7 @@
-# Christmas Together — V1
+# Christmas Together — Brisbane 2026 (development build)
+
+> **Repository setup in progress.** This repository currently contains the HTML entry point, Firebase configuration placeholder, Firestore rules, and documentation. The application will **not run until `app.js` and `events.json` have been uploaded** from the V1 package. Do not enable GitHub Pages or share with guests as a working site yet. No production Firebase or multi-user security testing has been performed.
+
 
 ## Preview
 Run `python3 -m http.server 8000` in this folder and open http://localhost:8000. Demo uses browser storage, any name and PIN of 6+ characters, and grants demo admin rights. No shared data in demo. Do not use demo for real private information.
