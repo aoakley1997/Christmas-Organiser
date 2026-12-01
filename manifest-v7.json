@@ -1,1 +1,17 @@
-{"name":"Christmas Together","short_name":"Christmas","start_url":"./preview-v7.html","scope":"./","display":"standalone","background_color":"#f7f8f5","theme_color":"#174d3d","icons":[{"src":"icon-v7.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{
+  "name": "Christmas Together",
+  "short_name": "Christmas",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#174d3d",
+  "icons": [
+    {
+      "src": "icon-v7.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
