@@ -6,7 +6,7 @@ service cloud.firestore { match /databases/{database}/documents {
  match /members/{uid} {allow read: if member(); allow write: if false;}
  match /events/{id} {allow read: if member(); allow write: if admin();}
  match /plans/{id} {allow read: if member(); allow write: if admin();}
- match /votes/{id} {allow read: if member(); allow create,update: if member() && request.resource.data.uid == request.auth.uid && id == request.resource.data.event + '_' + request.auth.uid && request.resource.data.value in ['yes','maybe','no'];}
+ match /votes/{id} {allow read: if member(); allow delete: if member() && resource.data.uid == request.auth.uid && id == resource.data.event + '_' + request.auth.uid; allow create,update: if member() && request.resource.data.uid == request.auth.uid && id == request.resource.data.event + '_' + request.auth.uid && request.resource.data.value in ['yes','maybe','no'];}
  match /availability/{id} {allow read: if member(); allow create,update: if member() && request.resource.data.uid == request.auth.uid && id == request.resource.data.event + '_' + request.auth.uid && request.resource.data.dates is list;}
  match /rsvps/{id} {allow read: if member(); allow create,update: if member() && request.resource.data.uid == request.auth.uid && id == request.resource.data.plan + '_' + request.auth.uid && request.resource.data.value in ['Going','Maybe','Cannot go'];}
  match /suggestions/{id} {allow read: if member(); allow create: if member() && request.resource.data.uid == request.auth.uid && request.resource.data.status == 'Pending'; allow update,delete: if admin();}
