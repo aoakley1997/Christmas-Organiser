@@ -7,15 +7,15 @@
     "end": "2026-12-24",
     "location": "King George Square, Brisbane",
     "description": "City Christmas tree.",
-    "url": "https://visit.brisbane.qld.au/christmas",
+    "url": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/christmas-in-brisbane",
     "price": null,
-    "verification": "Needs organiser confirmation",
+    "verification": "2026 listing checked 2 December 2026",
     "photo": "",
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A festive light experience at King George Square, Brisbane. City Christmas tree."
+    "summary": "22-metre Christmas tree in King George Square, on display from 27 November until early January."
   },
   {
     "id": "christmas-actually",
@@ -511,15 +511,15 @@
     "start": "2026-12-05",
     "end": "2026-12-23",
     "price": 0,
-    "summary": "Interactive oversized candy canes play music and glow at Stanley Street Plaza.",
+    "summary": "Interactive illuminated candy canes at Stanley Street Plaza, free entry.",
     "description": "Interactive oversized candy canes play music and glow at Stanley Street Plaza.",
-    "url": "https://www.visitsouthbank.com.au/things-to-do/christmas-begins-at-south-bank",
+    "url": "https://visit.brisbane.qld.gov.au/whats-on/inner-city/eat-and-drink-events/candy-cane-garden-cb52",
     "location": "South Bank, South Brisbane",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "Official South Bank program; check availability",
+    "verification": "2026 listing checked 2 December 2026",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6af6a2361b67b78910f3b1a8_Web%20Amigo%20%26%20Amigo_%20Candy%20Canes%2004%20copy.avif",
     "photoSource": "https://www.visitsouthbank.com.au/events/candy-cane-garden"
   },
@@ -551,9 +551,9 @@
     "description": "3–8pm. Free rides, market stalls, food trucks and fireworks.",
     "url": "https://www.ourlogan.com.au/Whats-On/Events/2026/City-of-Logan-Christmas-Carols",
     "price": 0,
-    "verification": "2026 source checked 2 December 2026",
+    "verification": "2026 listing checked 2 December 2026",
     "photo": "https://www.logan.qld.gov.au/files/sharedassets/ourlogan/v/1/events/article_christmas-carols-2026.jpg?w=1200",
-    "summary": "Free family carols at Griffith University Logan Campus, 3–8pm.",
+    "summary": "Free carols, rides, markets and fireworks, 5 December, 3–8pm.",
     "photoSource": "https://www.logan.qld.gov.au/whats-on/events/City-of-Logan-Christmas-Carols",
     "postcode": "4131",
     "lat": -27.6646858,
@@ -568,15 +568,15 @@
     "end": "2026-12-05",
     "location": "Flagstone, Queensland",
     "description": "Community carols and markets.",
-    "url": "https://www.logan.qld.gov.au/",
+    "url": "https://www.explorelogan.com.au/Whats-on",
     "price": null,
-    "verification": "Needs organiser confirmation",
+    "verification": "2026 listing checked 2 December 2026",
     "photo": "",
     "postcode": "4280",
     "lat": -27.82,
     "lon": 152.99,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A seasonal carols gathering at Flagstone, Queensland. Community carols and markets."
+    "summary": "5 December at Flagstone Sports Precinct; carols, markets, Santa, food trucks and laser finale."
   },
   {
     "id": "gasworks-christmas-market",
@@ -662,15 +662,15 @@
     "end": "2026-12-05",
     "location": "Sandgate, Queensland",
     "description": "Community Christmas festival.",
-    "url": "https://www.brisbane.qld.gov.au/",
+    "url": "https://www.viabrisbane.com/events/category/christmas",
     "price": null,
-    "verification": "Needs organiser confirmation",
+    "verification": "2026 listing checked 2 December 2026",
     "photo": "",
     "postcode": "4017",
     "lat": -27.32,
     "lon": 153.069,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A community Christmas celebration at Sandgate, Queensland. Community Christmas festival."
+    "summary": "Sandgate Town Centre, 5 December, 4–9pm."
   },
   {
     "id": "carols-livestream",
@@ -682,13 +682,13 @@
     "description": "Free, no registration. Gates 6pm, broadcast 7–9pm.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/lord-mayor-s-christmas-carols-livestream/212358135",
-    "verification": "2026 source checked 2 December 2026",
+    "verification": "2026 listing checked 2 December 2026",
     "photo": "",
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Watch the Riverstage concert live on the amphitheatre screen."
+    "summary": "Free livestream at Roma Street Parkland, 5 December, gates 6pm, show 7–9pm."
   },
   {
     "id": "carols",
@@ -706,7 +706,7 @@
     "lat": -27.47,
     "lon": 153.026,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Sold out. Free livestream at Roma Street Parkland is an alternative.",
+    "summary": "Riverstage performance on 5 December, 7–9pm; sold out, resale via Ticketmaster or free livestream at Roma Street Parkland.",
     "photoSource": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/lord-mayor-s-christmas-carols"
   },
   {
@@ -1111,15 +1111,15 @@
     "end": "2026-12-13",
     "location": "Jimboomba, Queensland",
     "description": "Community festival.",
-    "url": "https://www.logan.qld.gov.au/",
+    "url": "https://www.explorelogan.com.au/Whats-on",
     "price": null,
-    "verification": "Needs organiser confirmation",
+    "verification": "2026 listing checked 2 December 2026",
     "photo": "",
     "postcode": "4280",
     "lat": -27.82,
     "lon": 152.99,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A community Christmas celebration at Jimboomba, Queensland. Community festival."
+    "summary": "11–13 December at Hills College grounds; food, rides and family entertainment."
   },
   {
     "id": "kallangur",
