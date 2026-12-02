@@ -1586,21 +1586,21 @@
     "start": "2026-12-11",
     "end": "2026-12-19",
     "location": "Frederick Marsden Youth Centre, 10 Narangba Road, Kallangur",
-    "description": "Christmas village twilight markets across two weekends, 11–12 and 18–19 December, 4–9pm. See booking page for admission.",
-    "url": "https://www.trybooking.com/au/event/1520987",
-    "price": null,
-    "verification": "Event-specific source located",
+    "description": "11–12 and 18–19 December, 4–9pm. $3 entry at the gate or online; free onsite parking. Festive stalls, lights and food trucks.",
+    "url": "https://clover-bugle-lcly.squarespace.com/events",
+    "price": 3,
+    "verification": "2026 organiser calendar confirms dates, venue and admission",
     "photo": "https://kidsonthecoast.com.au/wp-content/uploads/2026/11/Moreton-bay-christmas-village-twilight-markets.jpg",
     "postcode": "4503",
     "lat": -27.25,
     "lon": 152.99,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Christmas village twilight markets across two weekends, 11–12 and 18–19 December, 4–9pm. See booking page for admission.",
+    "summary": "11–12 and 18–19 December, 4–9pm. $3 entry at the gate or online; free onsite parking. Festive stalls, lights and food trucks.",
     "photoSource": "https://kidsonthecoast.com.au/?p=10063117",
     "audit": {
-      "date": "2026-12-02",
-      "status": "Event-specific source located",
-      "source": "https://www.trybooking.com/au/event/1520987",
+      "date": "2026-12-03",
+      "status": "2026 organiser calendar confirms dates, venue and admission",
+      "source": "https://clover-bugle-lcly.squarespace.com/events",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     },
     "sessionDates": [
@@ -1608,7 +1608,8 @@
       "2026-12-12",
       "2026-12-18",
       "2026-12-19"
-    ]
+    ],
+    "source": "https://www.trybooking.com/DINZN"
   },
   {
     "id": "rosewood",
@@ -3729,6 +3730,27 @@
       "date": "2026-12-02",
       "status": "2026 guide listing; no separate owner page located",
       "source": "https://brisbanekids.com.au/christmas-lights-moreton-bay-city/",
+      "photoStatus": "No verified photo"
+    }
+  },
+  {
+    "id": "chermside-christmas-cino-club",
+    "name": "Christmas Cino Club",
+    "category": "Family",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "location": "Level 2 under The Dome, Westfield Chermside, corner Gympie and Hamilton Roads, Chermside",
+    "description": "16 December, 9:30–11am. $15 per child, up to two accompanying adults included. Westfield members only; bookings essential. Includes babycino and festive gift bag.",
+    "summary": "16 December, 9:30–11am. $15 per child, up to two accompanying adults included. Westfield members only; bookings essential. Includes babycino and festive gift bag.",
+    "url": "https://www.westfield.com.au/chermside/event/4lZ4iV4yC9D4Wo3WRTORhW/christmas-cino-club",
+    "price": 15,
+    "verification": "Official Westfield 2026 event terms confirm date, time, price and venue",
+    "photo": "",
+    "postcode": "4032",
+    "audit": {
+      "date": "2026-12-03",
+      "status": "Official Westfield 2026 event terms confirmed",
+      "source": "https://www.westfield.com.au/chermside/event/4lZ4iV4yC9D4Wo3WRTORhW/christmas-cino-club",
       "photoStatus": "No verified photo"
     }
   }
