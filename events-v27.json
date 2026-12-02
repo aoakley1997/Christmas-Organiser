@@ -7,7 +7,7 @@
     "end": "2026-12-31",
     "location": "King George Square, Brisbane",
     "description": "See the city's 22-metre Christmas tree in King George Square. On display from 27 November until early January; free to view.",
-    "url": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/christmas-in-brisbane",
+    "url": "https://visit.brisbane.qld.au/whats-on/brisbane/festivals-and-celebrations/brisbane-city-christmas-tree",
     "price": 0,
     "verification": "Official programme confirms display; exact January end date unpublished",
     "photo": "",
@@ -19,7 +19,7 @@
     "audit": {
       "date": "2026-12-02",
       "status": "Official programme confirms display; exact January end date unpublished",
-      "source": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/christmas-in-brisbane",
+      "source": "https://visit.brisbane.qld.au/whats-on/brisbane/festivals-and-celebrations/brisbane-city-christmas-tree",
       "photoStatus": "No verified photo"
     }
   },
@@ -836,7 +836,7 @@
     "price": 0,
     "url": "https://themarketfolk.com.au/pages/gasworks-christmas-market-2026",
     "verification": "Event-specific official source checked; published details recorded",
-    "photo": "",
+    "photo": "https://cdn.shopify.com/s/files/1/0573/5137/2980/files/tmf-gasworks-christmas-markets-2026.jpg?v=1794431835",
     "postcode": "4006",
     "lat": -27.45,
     "lon": 153.04,
@@ -850,7 +850,7 @@
       "date": "2026-12-02",
       "status": "Event-specific official source checked; published details recorded",
       "source": "https://themarketfolk.com.au/pages/gasworks-christmas-market-2026",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     },
     "additionalSources": [
       "https://themarketfolk.com.au/pages/gasworks-christmas-twilight-market-2026"
@@ -1294,8 +1294,8 @@
     "location": "Orion Springfield Central",
     "description": "Sunday festive markets 9am–4pm on 6, 13 and 20 December.",
     "price": null,
-    "url": "https://www.ipswichfirst.com.au/your-guide-to-christmas-in-ipswich-2026-division-2/",
-    "verification": "Current Ipswich council news programme confirms listing; dedicated source not established",
+    "url": "https://www.orionspringfieldcentral.com.au/experience/events/christmas-markets-on-main-street",
+    "verification": "Centre event link found; centre overview and council programme differ on dates, confirm before attending",
     "photo": "",
     "dates": [
       "2026-12-06",
@@ -1314,10 +1314,13 @@
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "Current Ipswich council news programme confirms listing; dedicated source not established",
-      "source": "https://www.ipswichfirst.com.au/your-guide-to-christmas-in-ipswich-2026-division-2/",
+      "status": "Centre event link found; centre overview and council programme differ on dates, confirm before attending",
+      "source": "https://www.orionspringfieldcentral.com.au/experience/events/christmas-markets-on-main-street",
       "photoStatus": "No verified photo"
-    }
+    },
+    "additionalSources": [
+      "https://www.ipswich.qld.gov.au/News-Articles-Folder/2026/Your-guide-to-Christmas-in-Ipswich-2026-Division-2"
+    ]
   },
   {
     "id": "pine-mountain",
@@ -1522,13 +1525,13 @@
     "description": "Free lights and live music at Fernberg Estate, 11–17 Dec, 6:45–8:15pm nightly. Enter Gate B, 168 Fernberg Road, Paddington. No bookings or onsite parking; assistance dogs only.",
     "url": "https://www.govhouse.qld.gov.au/event/christmas-lights-at-government-house/",
     "verification": "Event-specific official source checked; published details recorded",
-    "photo": "https://brisbanekids.com.au/wp-content/uploads/2025/11/Christmas-Lights-at-Government-House-2026.jpg",
+    "photo": "https://www.govhouse.qld.gov.au/wp-content/uploads/2026/11/GHXMAS_IMG_0439-scaled.jpg",
     "photoSource": "https://brisbanekids.com.au/events/week/2026-12-15/?hide_subsequent_recurrences=1",
     "audit": {
       "date": "2026-12-02",
       "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.govhouse.qld.gov.au/event/christmas-lights-at-government-house/",
-      "photoStatus": "Existing source image URL; visual and loading verification outstanding"
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -2364,8 +2367,8 @@
     "lat": -27.62,
     "lon": 152.97,
     "price": 0,
-    "summary": "Free active Christmas games for ages 4–17, 14 Dec, 1:30–3:30pm. Check booking requirements.",
-    "description": "Free active Christmas games for ages 4–17, 14 Dec, 1:30–3:30pm. Check booking requirements.",
+    "summary": "Free active Christmas games for ages 4–17, 14 Dec 1:30–3:30pm, Lake Parklands, Forest Lake. Booking essential via Bazil Grumble; meet at the park off Wivenhoe Circuit.",
+    "description": "Free active Christmas games for ages 4–17, 14 Dec 1:30–3:30pm, Lake Parklands, Forest Lake. Booking essential via Bazil Grumble; meet at the park off Wivenhoe Circuit.",
     "url": "https://www.brisbane.qld.gov.au/events/fast-fun-and-funky-christmas/201594562",
     "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
@@ -2383,8 +2386,8 @@
     "start": "2026-12-14",
     "end": "2026-12-24",
     "location": "Yamanto Central",
-    "description": "Meet Santa at Yamanto Central, 14–24 Dec, 10am–2pm daily. Check photo booking and pricing on the centre page.",
-    "price": null,
+    "description": "Free Santa meet-and-greet and DIY photos, 14–24 Dec, 10am–2pm daily, plus 17 Dec 5–7pm. No bookings; bring your own camera. No professional photography.",
+    "price": 0,
     "url": "https://yamantocentral.com.au/portfolio-item/santa-2026/",
     "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
@@ -2392,7 +2395,7 @@
     "lat": -27.616,
     "lon": 152.76,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Meet Santa at Yamanto Central, 14–24 Dec, 10am–2pm daily. Check photo booking and pricing on the centre page.",
+    "summary": "Free Santa meet-and-greet and DIY photos, 14–24 Dec, 10am–2pm daily, plus 17 Dec 5–7pm. No bookings; bring your own camera. No professional photography.",
     "audit": {
       "date": "2026-12-02",
       "status": "Event-specific official source checked; published details recorded",
@@ -2954,7 +2957,7 @@
     "url": "https://brisbanepowerhouse.org/events/brisbane-city-youth-ballet/",
     "price": 55,
     "verification": "Event-specific official source checked; published details recorded",
-    "photo": "",
+    "photo": "https://brisbanepowerhouse.org/wp-content/uploads/2026/07/NUTCRACKER26__1080x1920-scaled.jpg",
     "postcode": "4005",
     "lat": -27.467,
     "lon": 153.047,
@@ -2964,7 +2967,7 @@
       "date": "2026-12-02",
       "status": "Event-specific official source checked; published details recorded",
       "source": "https://brisbanepowerhouse.org/events/brisbane-city-youth-ballet/",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -3120,7 +3123,7 @@
     "location": "Orion Springfield Central",
     "description": "Orion Springfield Central advertises Christmas twilight markets 22–23 Dec; other 2026 listings specify 23 Dec. Check the centre's market listing for exact sessions.",
     "price": null,
-    "url": "https://www.orionspringfieldcentral.com.au/christmas",
+    "url": "https://www.orionspringfieldcentral.com.au/experience/events/christmas-twilight-markets",
     "verification": "Official centre programme found; dates conflict with other current listings",
     "photo": "",
     "postcode": "4300",
@@ -3131,7 +3134,7 @@
     "audit": {
       "date": "2026-12-02",
       "status": "Official centre programme found; dates conflict with other current listings",
-      "source": "https://www.orionspringfieldcentral.com.au/christmas",
+      "source": "https://www.orionspringfieldcentral.com.au/experience/events/christmas-twilight-markets",
       "photoStatus": "No verified photo"
     }
   },
