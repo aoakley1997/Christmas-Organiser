@@ -33,8 +33,8 @@
     "description": "Festive music performance; check session times.",
     "price": 79,
     "url": "https://brisbanepowerhouse.org/events/christmas-actually/",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
-    "photo": "",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://brisbanepowerhouse.org/wp-content/uploads/2024/07/Christmas-Actually-NEW.png",
     "postcode": "4005",
     "lat": -27.467,
     "lon": 153.047,
@@ -42,9 +42,9 @@
     "summary": "Live Love Actually soundtrack concert, ages 12+. Tickets $79–$125 plus $7.20 transaction fee. Weekdays 7:30pm; Saturday 4pm/7:30pm; Sunday 3pm/6pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://brisbanepowerhouse.org/events/christmas-actually/",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -81,7 +81,7 @@
     "description": "Find 16 miniature festive doors throughout the city.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/christmas-tiny-doors/213006369",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://www.trumba.com/i/DgA8fkVA9V8d2ozWSi5TbuGV.jpg",
     "postcode": "4000",
     "lat": -27.47,
@@ -91,7 +91,7 @@
     "photoSource": "https://www.viabrisbane.com/events/category/christmas",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/christmas-tiny-doors/213006369",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -106,7 +106,7 @@
     "description": "Festive dining throughout December.",
     "url": "https://www.visitsouthbank.com.au/events/celebrate-christmas-turkish-style-at-ahmets",
     "price": null,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "2026 event-specific listing located; published details may need final confirmation",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6aa384b13a2392a3494c923e_Ahmet%27s_28.08.26_web-64.avif",
     "postcode": "4101",
     "lat": -27.48,
@@ -116,7 +116,7 @@
     "photoSource": "https://www.visitsouthbank.com.au/events/celebrate-christmas-turkish-style-at-ahmets",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "2026 event-specific listing located; published details may need final confirmation",
       "source": "https://www.visitsouthbank.com.au/events/celebrate-christmas-turkish-style-at-ahmets",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -132,14 +132,14 @@
     "lat": -27.526,
     "lon": 153.267,
     "price": null,
-    "summary": "Find six hidden elves among museum exhibits, visit Santa’s Grotto and try festive crafts. Check museum admission and opening hours.",
-    "description": "Find six hidden elves among museum exhibits, visit Santa’s Grotto and try festive crafts. Check museum admission and opening hours.",
+    "summary": "Find six hidden elves and enjoy festive crafts at Redlands Coast Museum, 60 Smith Street, Cleveland. 1–18 Dec; weekdays 10am–3:30pm, weekends 9am–1pm. Museum admission applies; no activity booking, children accompanied.",
+    "description": "Find six hidden elves and enjoy festive crafts at Redlands Coast Museum, 60 Smith Street, Cleveland. 1–18 Dec; weekdays 10am–3:30pm, weekends 9am–1pm. Museum admission applies; no activity booking, children accompanied.",
     "url": "https://redlandscoastmuseum.org.au/events/elf-on-the-shelf/",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://redlandscoastmuseum.org.au/events/elf-on-the-shelf/",
       "photoStatus": "No verified photo"
     }
@@ -223,21 +223,21 @@
     "start": "2026-11-20",
     "end": "2026-12-19",
     "location": "Roma Street Parkland, Brisbane",
-    "description": "Illuminated garden trail; tickets required.",
-    "url": "https://www.enchantedgarden.com.au/",
+    "description": "Night Flight: seven immersive light zones at Roma Street Parkland, nightly 20 Nov–19 Dec. Timed entry 6:30–9:15pm every 15 minutes; food trucks from 5pm. Tickets via enchantedgarden.com.au; low-sensory sessions available.",
+    "url": "https://www.brisbane.qld.gov.au/events/the-enchanted-garden/212358110",
     "price": null,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
-    "photo": "",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://www.brisbane.qld.gov.au/content/brisbanecitycouncil/home/events/the-enchanted-garden/212358110/images/DgBxUvt70rPYShXGA9ki0K8L.jpg",
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Night Flight immersive light experience at Roma Street Parkland, nightly sessions from 6:30pm, last entry 9:15pm. Advance tickets required.",
+    "summary": "Night Flight: seven immersive light zones at Roma Street Parkland, nightly 20 Nov–19 Dec. Timed entry 6:30–9:15pm every 15 minutes; food trucks from 5pm. Tickets via enchantedgarden.com.au; low-sensory sessions available.",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
-      "source": "https://www.enchantedgarden.com.au/",
-      "photoStatus": "No verified photo"
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://www.brisbane.qld.gov.au/events/the-enchanted-garden/212358110",
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -250,7 +250,7 @@
     "description": "Roving musicians and entertainers in Valley Malls, 3–6pm on 2–4 December.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/christmas-in-the-valley/213212716",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Council programme checked; date-specific page may display one session",
     "photo": "https://www.trumba.com/i/DgDW61spVo3gLkbrsGSokzzD.jpg",
     "postcode": "4006",
     "lat": -27.45,
@@ -260,7 +260,7 @@
     "photoSource": "https://www.viabrisbane.com/events/category/christmas",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Council programme checked; date-specific page may display one session",
       "source": "https://www.brisbane.qld.gov.au/events/christmas-in-the-valley/213212716",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -272,16 +272,16 @@
     "start": "2026-11-25",
     "end": "2026-12-23",
     "location": "Brisbane Powerhouse, New Farm",
-    "description": "Festive circus; check performance dates.",
+    "description": "Adults-only festive circus and cabaret at Augathella Spiegeltent. Shows at 7pm; 2 hours. $49–$69 plus $7.20 transaction fee.",
     "price": 49,
     "url": "https://brisbanepowerhouse.org/events/cirque-du-sleigh/",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://brisbanepowerhouse.org/wp-content/uploads/2026/10/CirqueDuSleigh_1920x1080.2-NOTEXT.png",
     "postcode": "4005",
     "lat": -27.467,
     "lon": 153.047,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Adults only (18+), circus and cabaret, 7pm. Tickets from $49 plus $7.20 fee.",
+    "summary": "Adults-only festive circus and cabaret at Augathella Spiegeltent. Shows at 7pm; 2 hours. $49–$69 plus $7.20 transaction fee.",
     "photoSource": "https://busybrisbane.com/events/e0be7591-63f6-4819-b3d7-cc266b8a2cfc",
     "sessionDates": [
       "2026-11-25",
@@ -306,7 +306,7 @@
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://brisbanepowerhouse.org/events/cirque-du-sleigh/",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -318,21 +318,21 @@
     "start": "2026-12-02",
     "end": "2026-12-02",
     "location": "Heritage Lanes, Brisbane",
-    "description": "City Christmas market.",
+    "description": "Free Christmas pop-up market at 80 Ann Street, Brisbane City, Wednesday 2 Dec, 11:30am–2:30pm.",
     "url": "https://themarketfolk.com.au/pages/heritage-lanes-christmas-market-2026",
-    "price": null,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
-    "photo": "",
+    "price": 0,
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://cdn.shopify.com/s/files/1/0573/5137/2980/files/tmf-heritage-lanes-christmas-market-2026.jpg?v=1794431835",
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A Christmas market at Heritage Lanes, Brisbane. City Christmas market.",
+    "summary": "Free Christmas pop-up market at 80 Ann Street, Brisbane City, Wednesday 2 Dec, 11:30am–2:30pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://themarketfolk.com.au/pages/heritage-lanes-christmas-market-2026",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -366,16 +366,16 @@
     "start": "2026-12-04",
     "end": "2026-12-18",
     "location": "King George Square",
-    "description": "Twilight market, 4–9pm.",
+    "description": "BrisStyle handmade twilight market at King George Square, 4 and 18 Dec, 4–9pm.",
     "url": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/brisstyle-twilight-markets-2026",
     "price": null,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://www.trumba.com/i/DgDdvB65ejuRLyYOMAmXLq5P.png",
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A Christmas market at King George Square. Twilight market, 4–9pm.",
+    "summary": "BrisStyle handmade twilight market at King George Square, 4 and 18 Dec, 4–9pm.",
     "photoSource": "https://www.viabrisbane.com/events/category/christmas",
     "sessionDates": [
       "2026-12-04",
@@ -383,7 +383,7 @@
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/brisstyle-twilight-markets-2026",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -398,7 +398,7 @@
     "description": "Free festive entertainment daily 11am–3pm, with additional 4–8pm shows on late-trading nights.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/christmas-on-queen/213009336",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://www.trumba.com/i/DgBSZRtwNvuDQNs%2ADiypqa1E.jpg",
     "postcode": "4000",
     "lat": -27.47,
@@ -408,7 +408,7 @@
     "photoSource": "https://www.viabrisbane.com/events/category/christmas",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/christmas-on-queen/213009336",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -423,7 +423,7 @@
     "description": "Christmas projections on City Hall.",
     "url": "https://www.brisbane.qld.gov.au/events/city-hall-lights/213006332",
     "price": 0,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://cd-visit.beda.systems/-/jssmedia/project/beda/shared/1_brisbane-lga/1_the-city/child-watching-the-christmas-tree-lighting_city-hall-lights.jpg?h=1080&iar=0&w=1920&rev=387ef98b7c4e435bbd2a1b4d7f0753ac&hash=AAD72F7EE158D12641F1B7ECE63E139A&mw=3840",
     "postcode": "4000",
     "lat": -27.47,
@@ -433,7 +433,7 @@
     "photoSource": "https://visit.brisbane.qld.au/christmas",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/city-hall-lights/213006332",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -487,7 +487,7 @@
     "description": "7pm performance; from $34.90.",
     "price": 43.9,
     "url": "https://tickets.oztix.com.au/outlet/event/b4a85dae-2d6b-4320-8804-e489c9173bae",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://assets.oztix.com.au/image/ce2dbd22-6dcc-4bc5-99b9-3363b2e9b768.png?width=600&height=300",
     "postcode": "4006",
     "lat": -27.45,
@@ -497,7 +497,7 @@
     "photoSource": "https://busybrisbane.com/events/11e47e7d-c998-461b-af09-3f113e544e68",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://tickets.oztix.com.au/outlet/event/b4a85dae-2d6b-4320-8804-e489c9173bae",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -563,7 +563,7 @@
     "description": "Free local dance and music showcases at 5pm, 6pm and 7pm; check location and session on the official programme.",
     "price": 0,
     "url": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/starz-christmas-spectacular-2026",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "2026 event-specific listing located; published details may need final confirmation",
     "photo": "https://www.trumba.com/i/DgBzCrD4KWDrau1JqLT6lmc-.jpg",
     "postcode": "4000",
     "lat": -27.47,
@@ -583,7 +583,7 @@
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "2026 event-specific listing located; published details may need final confirmation",
       "source": "https://visit.brisbane.qld.au/whats-on/the-city/festivals-and-celebrations/starz-christmas-spectacular-2026",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -595,21 +595,21 @@
     "start": "2026-12-04",
     "end": "2026-12-04",
     "location": "Paddington, Brisbane",
-    "description": "Paddington street festival with late shopping and stalls, from Lower Given Terrace to Upper Latrobe Terrace.",
+    "description": "Paddington street festival with late shopping, dining, carols, Santa and markets, Friday 4 Dec, 5–9pm.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/terrace-s-by-twilight-paddington-s-christmas-festival/212301183",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
-    "photo": "",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://www.brisbane.qld.gov.au/content/brisbanecitycouncil/home/events/terrace-s-by-twilight-paddington-s-christmas-festival/212301183/images/DgBMCvi-qDten86cLQcMQxUo.jpg",
     "postcode": "4064",
     "lat": -27.46,
     "lon": 152.996,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Paddington street festival with late shopping and stalls, from Lower Given Terrace to Upper Latrobe Terrace.",
+    "summary": "Paddington street festival with late shopping, dining, carols, Santa and markets, Friday 4 Dec, 5–9pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/terrace-s-by-twilight-paddington-s-christmas-festival/212301183",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -622,7 +622,7 @@
     "description": "Free Christmas stage show on weekdays at noon and 1pm.",
     "url": "https://www.brisbane.qld.gov.au/events/the-greatest-time-of-the-year/213009401",
     "price": 0,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://www.trumba.com/i/DgDCA174T56Hd0QPS97tBy4v.jpg",
     "postcode": "4000",
     "lat": -27.47,
@@ -649,7 +649,7 @@
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/the-greatest-time-of-the-year/213009401",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -663,9 +663,9 @@
     "location": "Davies Park, West End",
     "description": "4–10pm festive market.",
     "price": 0,
-    "url": "https://goodwillprojects.com.au/markets/west-end/",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
-    "photo": "",
+    "url": "https://goodwillprojects.com.au/events/west-end-christmas-markets/",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://goodwillprojects.com.au/wp-content/uploads/2023/10/WEST-END-XMAS-FB-BANNER.png",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
@@ -673,9 +673,9 @@
     "summary": "Friday 4 December, 4–10pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
-      "source": "https://goodwillprojects.com.au/markets/west-end/",
-      "photoStatus": "No verified photo"
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://goodwillprojects.com.au/events/west-end-christmas-markets/",
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -685,20 +685,20 @@
     "start": "2026-12-05",
     "end": "2026-12-05",
     "location": "Banyo Memorial Park",
-    "description": "Swingalicious Big Band carols performance, 5–6pm at Banyo Memorial Park.",
+    "description": "Free community Christmas celebration at Banyo Memorial Park, 5 Dec, 2–6pm. Swingalicious Big Band performs 4–5pm.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/bands-in-parks-banyo-community-christmas-carols/210741607",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://www.trumba.com/i/DgBS8HRE2hYJHi8svc8eEpEp.jpg",
     "postcode": "4014",
     "lat": -27.37,
     "lon": 153.08,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Swingalicious Big Band carols performance, 5–6pm at Banyo Memorial Park.",
+    "summary": "Free community Christmas celebration at Banyo Memorial Park, 5 Dec, 2–6pm. Swingalicious Big Band performs 4–5pm.",
     "photoSource": "https://www.viabrisbane.com/events/category/christmas",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/bands-in-parks-banyo-community-christmas-carols/210741607",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -742,12 +742,12 @@
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "2026 event-specific listing located; published details may need final confirmation",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6af6a2361b67b78910f3b1a8_Web%20Amigo%20%26%20Amigo_%20Candy%20Canes%2004%20copy.avif",
     "photoSource": "https://www.visitsouthbank.com.au/events/candy-cane-garden",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "2026 event-specific listing located; published details may need final confirmation",
       "source": "https://visit.brisbane.qld.gov.au/whats-on/inner-city/eat-and-drink-events/candy-cane-garden-cb52",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -762,7 +762,7 @@
     "description": "Free outdoor Christmas movie at Little Bayside Park, 7–8:40pm.",
     "price": 0,
     "url": "https://www.manlyharbourvillage.com/event-details/free-movies-in-the-park-christmas-special",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4179",
     "lat": -27.454,
@@ -771,7 +771,7 @@
     "summary": "Free outdoor Christmas movie at Little Bayside Park, 7–8:40pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.manlyharbourvillage.com/event-details/free-movies-in-the-park-christmas-special",
       "photoStatus": "No verified photo"
     }
@@ -786,7 +786,7 @@
     "description": "3–8pm. Free rides, market stalls, food trucks and fireworks.",
     "url": "https://www.ourlogan.com.au/Whats-On/Events/2026/City-of-Logan-Christmas-Carols",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://www.logan.qld.gov.au/files/sharedassets/ourlogan/v/1/events/article_christmas-carols-2026.jpg?w=1200",
     "summary": "Free carols, rides, markets and fireworks, 5 December, 3–8pm.",
     "photoSource": "https://www.logan.qld.gov.au/whats-on/events/City-of-Logan-Christmas-Carols",
@@ -796,7 +796,7 @@
     "geoAccuracy": "Council venue coordinates",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.ourlogan.com.au/Whats-On/Events/2026/City-of-Logan-Christmas-Carols",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -808,19 +808,19 @@
     "start": "2026-12-05",
     "end": "2026-12-05",
     "location": "Flagstone, Queensland",
-    "description": "Free community Christmas carols and twilight markets, 5 December.",
+    "description": "Free carols and twilight markets at Flagstone Sports Precinct, Flagstonian Drive, 5 Dec, 4–8pm. Santa and Grinch photos and laser finale.",
     "url": "https://www.peet.com.au/communities/queensland/flagstone/updates/flagstone-christmas-carols-2026/",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4280",
     "lat": -27.82,
     "lon": 152.99,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Free community Christmas carols and twilight markets, 5 December.",
+    "summary": "Free carols and twilight markets at Flagstone Sports Precinct, Flagstonian Drive, 5 Dec, 4–8pm. Santa and Grinch photos and laser finale.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.peet.com.au/communities/queensland/flagstone/updates/flagstone-christmas-carols-2026/",
       "photoStatus": "No verified photo"
     }
@@ -832,26 +832,29 @@
     "start": "2026-12-05",
     "end": "2026-12-12",
     "location": "Gasworks Plaza, Newstead",
-    "description": "Christmas market; check hours.",
+    "description": "Free artisan markets at Gasworks Plaza: 5 Dec 9am–1pm; 12 Dec 4–8pm (separate twilight event).",
     "price": 0,
-    "url": "https://themarketfolk.com.au/pages/visit-us/",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "url": "https://themarketfolk.com.au/pages/gasworks-christmas-market-2026",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4006",
     "lat": -27.45,
     "lon": 153.04,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "5 December 9am–1pm and 12 December 4–8pm; free entry.",
+    "summary": "Free artisan markets at Gasworks Plaza: 5 Dec 9am–1pm; 12 Dec 4–8pm (separate twilight event).",
     "sessionDates": [
       "2026-12-05",
       "2026-12-12"
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
-      "source": "https://themarketfolk.com.au/pages/visit-us/",
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://themarketfolk.com.au/pages/gasworks-christmas-market-2026",
       "photoStatus": "No verified photo"
-    }
+    },
+    "additionalSources": [
+      "https://themarketfolk.com.au/pages/gasworks-christmas-twilight-market-2026"
+    ]
   },
   {
     "id": "handmade-expo-christmas-extravaganza",
@@ -911,7 +914,7 @@
     "description": "Waterfront produce and food stalls, 6am–noon on 5 and 19 December.",
     "price": null,
     "url": "https://www.manlyharbourvillage.com/event-details/jan-powers-farmers-markets-christmas-edition-2026-12-05-06-00",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Official listing for 5 Dec; second date supported by 2026 market guide",
     "photo": "",
     "postcode": "4179",
     "lat": -27.454,
@@ -924,7 +927,7 @@
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Official listing for 5 Dec; second date supported by 2026 market guide",
       "source": "https://www.manlyharbourvillage.com/event-details/jan-powers-farmers-markets-christmas-edition-2026-12-05-06-00",
       "photoStatus": "No verified photo"
     }
@@ -936,19 +939,19 @@
     "start": "2026-12-05",
     "end": "2026-12-05",
     "location": "Sandgate, Queensland",
-    "description": "Sandgate town centre Christmas festival, 4–9pm on 5 December.",
+    "description": "Free Sandgate Christmas festival, 5 Dec, 4–9pm. Street parade, market stalls, rides and entertainment; some activities may cost extra.",
     "url": "https://sandgatebayside.com.au/jingle-all-the-bay/",
-    "price": null,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "price": 0,
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4017",
     "lat": -27.32,
     "lon": 153.069,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Sandgate town centre Christmas festival, 4–9pm on 5 December.",
+    "summary": "Free Sandgate Christmas festival, 5 Dec, 4–9pm. Street parade, market stalls, rides and entertainment; some activities may cost extra.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://sandgatebayside.com.au/jingle-all-the-bay/",
       "photoStatus": "No verified photo"
     }
@@ -963,8 +966,8 @@
     "description": "Free, no registration. Gates 6pm, broadcast 7–9pm.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/lord-mayor-s-christmas-carols-livestream/212358135",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
-    "photo": "",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://www.brisbane.qld.gov.au/content/brisbanecitycouncil/home/events/lord-mayor-s-christmas-carols-livestream/212358135/images/DgBeGcepeFupsFJ1YJwc-4TP.jpg",
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
@@ -972,9 +975,9 @@
     "summary": "Free livestream at Roma Street Parkland, 5 December, gates 6pm, show 7–9pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/lord-mayor-s-christmas-carols-livestream/212358135",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -987,7 +990,7 @@
     "description": "Sold out. Riverstage concert 5 December; try official resale or the free Roma Street Parkland livestream.",
     "url": "https://www.brisbane.qld.gov.au/events/lord-mayor-s-christmas-carols-2026/212368519",
     "price": 8.5,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Official event page checked; sold-out status may change",
     "photo": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/events,-arts-and-culture/images/2025.12.06_LordMayor'sChristmasCarols-36-(1).jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
     "postcode": "4000",
     "lat": -27.47,
@@ -997,7 +1000,7 @@
     "photoSource": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane/lord-mayor-s-christmas-carols",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Official event page checked; sold-out status may change",
       "source": "https://www.brisbane.qld.gov.au/events/lord-mayor-s-christmas-carols-2026/212368519",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -1012,8 +1015,8 @@
     "description": "Free weekend stage show with Rhett Marrow and Jason Gray, noon and 1pm.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/the-magic-circus-show-christmas-edition/213009389",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
-    "photo": "",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://www.brisbane.qld.gov.au/content/brisbanecitycouncil/home/events/the-magic-circus-show-christmas-edition/213009389/images/DgBmVgnrhOWXTK4Dw3wKO2nc.jpg",
     "postcode": "4000",
     "lat": -27.47,
     "lon": 153.026,
@@ -1029,9 +1032,9 @@
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/the-magic-circus-show-christmas-edition/213009389",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -1044,7 +1047,7 @@
     "description": "Free community carols, 4–8pm, with family activities and Santa.",
     "url": "https://www.moretonbay.qld.gov.au/Events/North-Lakes-Christmas-Carols",
     "price": 0,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "2026 event-specific listing located; published details may need final confirmation",
     "photo": "https://www.moretonbay.qld.gov.au/files/assets/public/v/1/events/north-lakes-carols-stage.jpg?w=1200",
     "postcode": "4509",
     "lat": -27.2346006,
@@ -1054,7 +1057,7 @@
     "photoSource": "https://www.moretonbay.qld.gov.au/Events/North-Lakes-Christmas-Carols",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "2026 event-specific listing located; published details may need final confirmation",
       "source": "https://www.moretonbay.qld.gov.au/Events/North-Lakes-Christmas-Carols",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -1068,9 +1071,9 @@
     "location": "Station Street, Nundah",
     "description": "4–10pm.",
     "price": null,
-    "url": "https://goodwillprojects.com.au/markets/nundah/",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
-    "photo": "",
+    "url": "https://goodwillprojects.com.au/events/nundah-christmas-twilight-markets/",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://goodwillprojects.com.au/wp-content/uploads/2022/11/website-480x720-1.png",
     "postcode": "4012",
     "lat": -27.402,
     "lon": 153.06,
@@ -1078,9 +1081,9 @@
     "summary": "Saturday 5 December, 4–10pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
-      "source": "https://goodwillprojects.com.au/markets/nundah/",
-      "photoStatus": "No verified photo"
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://goodwillprojects.com.au/events/nundah-christmas-twilight-markets/",
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -1093,7 +1096,7 @@
     "description": "Family Christmas celebrations from 3pm at Little Bayside Park.",
     "price": null,
     "url": "https://www.manlyharbourvillage.com/event-details/santa-in-the-park",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://static.wixstatic.com/media/f4adef_635c25cc39a1422ba36845323b44b279~mv2.jpg/v1/fill/w_2048,h_1365,al_c,q_90/f4adef_635c25cc39a1422ba36845323b44b279~mv2.jpg",
     "postcode": "4179",
     "lat": -27.454,
@@ -1103,7 +1106,7 @@
     "photoSource": "https://busybrisbane.com/events/4bde21a9-70d8-4a17-a6de-c96827166fc4",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.manlyharbourvillage.com/event-details/santa-in-the-park",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -1148,12 +1151,12 @@
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "2026 event-specific listing located; published details may need final confirmation",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6afa52de127635be5f6edf2c_DR_20251203_Elves_005.avif",
     "photoSource": "https://www.visitsouthbank.com.au/events/the-giant-elves",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "2026 event-specific listing located; published details may need final confirmation",
       "source": "https://www.visitsouthbank.com.au/events/the-giant-elves",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -1243,7 +1246,7 @@
     "description": "Free community celebration 4–7:30pm with multicultural food, children's activities, stalls and carols.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/kelvin-grove-community-carols-and-christmas-markets/213440367",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://www.brisbane.qld.gov.au/content/brisbanecitycouncil/home/events/kelvin-grove-community-carols-and-christmas-markets/213440367/images/DgDLBRU6le3osu-ws4J59Qtw.jpg",
     "postcode": "4059",
     "lat": -27.448,
@@ -1253,7 +1256,7 @@
     "photoSource": "https://www.brisbane.qld.gov.au/events/kelvin-grove-community-carols-and-christmas-markets/213440367",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/kelvin-grove-community-carols-and-christmas-markets/213440367",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -1265,19 +1268,19 @@
     "start": "2026-12-06",
     "end": "2026-12-06",
     "location": "New Farm Park",
-    "description": "Free community carols at New Farm Park, noon–3pm.",
+    "description": "Free community carols at New Farm Park, 6 Dec, 5:30–7:30pm.",
     "price": 0,
     "url": "https://www.brisbane.qld.gov.au/events/light-up-carols/207432191",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4005",
     "lat": -27.467,
     "lon": 153.047,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Free community carols at New Farm Park, noon–3pm.",
+    "summary": "Free community carols at New Farm Park, 6 Dec, 5:30–7:30pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.brisbane.qld.gov.au/events/light-up-carols/207432191",
       "photoStatus": "No verified photo"
     }
@@ -1376,7 +1379,7 @@
     "description": "Second week of roving festive performances, 9–11 December, 3–6pm.",
     "url": "https://www.brisbane.qld.gov.au/events/christmas-in-the-valley/213212716",
     "price": 0,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Council programme checked; date-specific page may display one session",
     "photo": "",
     "postcode": "4006",
     "lat": -27.45,
@@ -1385,7 +1388,7 @@
     "summary": "Second week of roving festive performances, 9–11 December, 3–6pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Council programme checked; date-specific page may display one session",
       "source": "https://www.brisbane.qld.gov.au/events/christmas-in-the-valley/213212716",
       "photoStatus": "No verified photo"
     }
@@ -1421,23 +1424,34 @@
     "start": "2026-12-09",
     "end": "2026-12-19",
     "location": "QPAC, South Brisbane",
-    "description": "Festive ballet; check individual performances.",
+    "description": "Queensland Ballet's festive classic at QPAC Glasshouse Theatre, 9–19 Dec on selected dates. Approx. 2h10. Check performance time, tickets and availability.",
     "url": "https://www.queenslandballet.com.au/performances/2026/the-nutcracker",
     "price": null,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://kidsonthecoast.com.au/wp-content/uploads/2026/08/0825_qpac_thenutcracker_hero.jpg",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A seasonal performance at QPAC, South Brisbane. Festive ballet; check individual performances.",
+    "summary": "Queensland Ballet's festive classic at QPAC Glasshouse Theatre, 9–19 Dec on selected dates. Approx. 2h10. Check performance time, tickets and availability.",
     "photoSource": "https://kidsonthecoast.com.au/event/the-nutcracker-2026/",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.queenslandballet.com.au/performances/2026/the-nutcracker",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
-    }
+    },
+    "sessionDates": [
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19"
+    ]
   },
   {
     "id": "qso",
@@ -1446,16 +1460,16 @@
     "start": "2026-12-10",
     "end": "2026-12-12",
     "location": "South Bank",
-    "description": "Family Christmas orchestral concert, 10 December 11:30am and 12 December 10am; check ticket availability.",
+    "description": "Family orchestral Christmas concert in QSO Studio, South Bank. 10 and 12 Dec, 10am and 11:30am both days. Adults $52, children/students $25 plus $7.95 fee; 45 minutes.",
     "url": "https://qso.com.au/events/2026/for-families/christmas-with-qso",
-    "price": null,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "price": 52,
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://kidsonthecoast.com.au/wp-content/uploads/2026/11/1117_queenslandsymphonyorchestra_christmas2-1024x576.jpg",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Family Christmas orchestral concert, 10 December 11:30am and 12 December 10am; check ticket availability.",
+    "summary": "Family orchestral Christmas concert in QSO Studio, South Bank. 10 and 12 Dec, 10am and 11:30am both days. Adults $52, children/students $25 plus $7.95 fee; 45 minutes.",
     "photoSource": "https://kidsonthecoast.com.au/event/christmas-with-qso/",
     "sessionDates": [
       "2026-12-10",
@@ -1463,7 +1477,7 @@
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://qso.com.au/events/2026/for-families/christmas-with-qso",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -1504,16 +1518,16 @@
     "lat": -27.46,
     "lon": 152.98,
     "price": 0,
-    "summary": "Free nightly lights 11–17 December, 6:45–8:15pm. Enter Gate B, 168 Fernberg Road. No booking required; street parking only.",
-    "description": "Festive lights at Government House; check visitor entry arrangements.",
-    "url": "https://www.govhouse.qld.gov.au/",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "summary": "Free lights and live music at Fernberg Estate, 11–17 Dec, 6:45–8:15pm nightly. Enter Gate B, 168 Fernberg Road, Paddington. No bookings or onsite parking; assistance dogs only.",
+    "description": "Free lights and live music at Fernberg Estate, 11–17 Dec, 6:45–8:15pm nightly. Enter Gate B, 168 Fernberg Road, Paddington. No bookings or onsite parking; assistance dogs only.",
+    "url": "https://www.govhouse.qld.gov.au/event/christmas-lights-at-government-house/",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://brisbanekids.com.au/wp-content/uploads/2025/11/Christmas-Lights-at-Government-House-2026.jpg",
     "photoSource": "https://brisbanekids.com.au/events/week/2026-12-15/?hide_subsequent_recurrences=1",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
-      "source": "https://www.govhouse.qld.gov.au/",
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://www.govhouse.qld.gov.au/event/christmas-lights-at-government-house/",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
   },
@@ -1661,7 +1675,7 @@
     "description": "Free festive light installation 6:30–9:30pm nightly. Lower-sensory evening 14 December, 6–9pm.",
     "price": 0,
     "url": "https://visit.brisbane.qld.au/whats-on/ipswich/festivals-and-celebrations/st-nicholas-precinct-e95e",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "2026 event-specific listing located; published details may need final confirmation",
     "photo": "",
     "postcode": "4305",
     "lat": -27.616,
@@ -1670,7 +1684,7 @@
     "summary": "Free festive light installation 6:30–9:30pm nightly. Lower-sensory evening 14 December, 6–9pm.",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "2026 event-specific listing located; published details may need final confirmation",
       "source": "https://visit.brisbane.qld.au/whats-on/ipswich/festivals-and-celebrations/st-nicholas-precinct-e95e",
       "photoStatus": "No verified photo"
     }
@@ -1682,20 +1696,20 @@
     "start": "2026-12-12",
     "end": "2026-12-24",
     "location": "QPAC, South Brisbane",
-    "description": "Shake & Stir’s stage adaptation of Charles Dickens’ festive classic at QPAC Playhouse.",
+    "description": "Shake & Stir's Dickens stage adaptation at QPAC Playhouse, 12–24 Dec. $65–$75 plus $7.50 fee; 90 minutes, no interval. Check individual performance times.",
     "url": "https://www.qpac.com.au/whats-on/2026/shakestir-a-christmas-carol",
-    "price": null,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "price": 65,
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6aa03f58031642a205285404_6f95286955a4800899d891dfce84e375.avif",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Shake & Stir’s stage adaptation of Charles Dickens’ festive classic at QPAC Playhouse.",
+    "summary": "Shake & Stir's Dickens stage adaptation at QPAC Playhouse, 12–24 Dec. $65–$75 plus $7.50 fee; 90 minutes, no interval. Check individual performance times.",
     "photoSource": "https://www.visitsouthbank.com.au/events/a-christmas-carol",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.qpac.com.au/whats-on/2026/shakestir-a-christmas-carol",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -1736,15 +1750,15 @@
     "lat": -27.45,
     "lon": 152.98,
     "price": 0,
-    "summary": "4–8pm; entertainment, food, Santa and fireworks.",
-    "description": "4–8pm; entertainment, food, Santa and fireworks.",
-    "url": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/about-council/documents/living-in-brisbane-december-2026-west.pdf",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "summary": "Free Rotary carols at Dorrington Park, Ashgrove, 12 Dec, 4–8pm, with family entertainment, food and fireworks.",
+    "description": "Free Rotary carols at Dorrington Park, Ashgrove, 12 Dec, 4–8pm, with family entertainment, food and fireworks.",
+    "url": "https://www.brisbane.qld.gov.au/events/carols-by-candlelight-presented-by-rotary-ashgrove-the-gap-and-brisbane-rivercit/208141084",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
-      "source": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/about-council/documents/living-in-brisbane-december-2026-west.pdf",
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://www.brisbane.qld.gov.au/events/carols-by-candlelight-presented-by-rotary-ashgrove-the-gap-and-brisbane-rivercit/208141084",
       "photoStatus": "No verified photo"
     }
   },
@@ -1950,20 +1964,20 @@
     "start": "2026-12-12",
     "end": "2026-12-23",
     "price": 0,
-    "summary": "Free daily hands-on craft activities hosted by Museum of Brisbane at Riverside Green, 12–23 December.",
-    "description": "Free daily hands-on craft activities hosted by Museum of Brisbane at Riverside Green, 12–23 December.",
+    "summary": "Free daily hands-on Christmas craft activities at Riverside Green, 12–23 Dec, 9am–5pm. Activities change daily.",
+    "description": "Free daily hands-on Christmas craft activities at Riverside Green, 12–23 Dec, 9am–5pm. Activities change daily.",
     "url": "https://www.visitsouthbank.com.au/events/kids-craft-workshops",
     "location": "South Bank, South Brisbane",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6af6a5019c1a9d8a794d537f_web%20xmas%20workshop%201.avif",
     "photoSource": "https://www.visitsouthbank.com.au/events/kids-craft-workshops",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.visitsouthbank.com.au/events/kids-craft-workshops",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -1978,7 +1992,7 @@
     "description": "Christmas celebrations.",
     "url": "https://www.moretonbay.qld.gov.au/Events/Murrumba-Christmas-Spectacular",
     "price": 0,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "2026 event-specific listing located; published details may need final confirmation",
     "photo": "https://www.moretonbay.qld.gov.au/files/assets/public/v/1/events/christmas-ensemble.jpg?w=1200",
     "postcode": "4503",
     "lat": -27.2664,
@@ -1988,7 +2002,7 @@
     "photoSource": "https://www.moretonbay.qld.gov.au/Events/Murrumba-Christmas-Spectacular",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "2026 event-specific listing located; published details may need final confirmation",
       "source": "https://www.moretonbay.qld.gov.au/Events/Murrumba-Christmas-Spectacular",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -2029,21 +2043,21 @@
     "start": "2026-12-12",
     "end": "2026-12-23",
     "location": "Little Stanley Street, South Brisbane",
-    "description": "Browse gifts from local independent makers along Little Stanley Street.",
+    "description": "Free gift markets on Little Stanley Street, 12–23 Dec, 10am–9pm according to organiser.",
     "url": "https://www.visitsouthbank.com.au/events/gift-markets",
     "price": 0,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
-    "photo": "",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6af6a12da8ff157b4bf82e6c_Collective%20markets%20christmas%201%20%281%29.avif",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Free gift markets on Little Stanley Street, 12–23 December. Organiser lists 10am–9pm; council lists closing at 8pm, so check before attending.",
+    "summary": "Free gift markets on Little Stanley Street, 12–23 Dec, 10am–9pm according to organiser.",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.visitsouthbank.com.au/events/gift-markets",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image URL; render not independently verified"
     }
   },
   {
@@ -2061,13 +2075,13 @@
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "Event-specific source located",
-    "photo": "",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6af6a66e828aef55445a1351_santa%20photo%20web.avif",
     "audit": {
       "date": "2026-12-02",
-      "status": "Event-specific source located",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.visitsouthbank.com.au/events/santa-photos",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image URL; render not independently verified"
     }
   },
   {
@@ -2101,20 +2115,20 @@
     "start": "2026-12-12",
     "end": "2026-12-23",
     "price": 0,
-    "summary": "A roaming musical float brings a 45-minute live festive performance to the precinct each evening.",
-    "description": "A roaming musical float brings a 45-minute live festive performance to the precinct each evening.",
+    "summary": "Free roaming musical float, 12–23 Dec from 5pm daily. Follow the 45-minute performance around South Bank.",
+    "description": "Free roaming musical float, 12–23 Dec from 5pm daily. Follow the 45-minute performance around South Bank.",
     "url": "https://www.visitsouthbank.com.au/events/sunny-and-the-gift-wrappers",
     "location": "South Bank, South Brisbane",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6afd40b7a68cca1b2c947dfb_SUNNY%20AND%20THE%20GIFT%20WRAPPERS_v2.avif",
     "photoSource": "https://www.visitsouthbank.com.au/things-to-do/christmas-begins-at-south-bank",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.visitsouthbank.com.au/events/sunny-and-the-gift-wrappers",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -2126,16 +2140,16 @@
     "start": "2026-12-12",
     "end": "2026-12-13",
     "location": "QPAC Concert Hall, South Brisbane",
-    "description": "The 2006 Christmas romantic comedy screened with Hans Zimmer’s score performed live by Southern Cross Symphony.",
-    "price": null,
+    "description": "The Holiday (2006) screened with live Southern Cross Symphony at QPAC Concert Hall, 12–13 Dec. Additional Sunday show 5:30pm. $99–$149 plus $7.90 fee; 2h35 incl interval.",
+    "price": 99,
     "url": "https://www.qpac.com.au/whats-on/2026/the-holiday-in-concert",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://images.toopa.com/1485953_212205517135_l_theholidayinconcert.png",
-    "summary": "The 2006 Christmas romantic comedy screened with Hans Zimmer’s score performed live by Southern Cross Symphony.",
+    "summary": "The Holiday (2006) screened with live Southern Cross Symphony at QPAC Concert Hall, 12–13 Dec. Additional Sunday show 5:30pm. $99–$149 plus $7.90 fee; 2h35 incl interval.",
     "photoSource": "https://brisbanemumsgroup.com.au/the-holiday-in-concert/",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.qpac.com.au/whats-on/2026/the-holiday-in-concert",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -2247,10 +2261,10 @@
     "end": "2026-12-12",
     "location": "Redcliffe Parade, Redcliffe",
     "description": "Seaside festive market.",
-    "url": "https://goodwillprojects.com.au/events/",
+    "url": "https://goodwillprojects.com.au/events/redcliffe-christmas-twilight-market/",
     "price": null,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
-    "photo": "",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://goodwillprojects.com.au/wp-content/uploads/2025/10/GWP-Redcliffe-Christmas-Twilight-Market-Mailchimp-Banner_-1200-%C3%97-423-px.png",
     "postcode": "4020",
     "lat": -27.23,
     "lon": 153.115,
@@ -2261,9 +2275,9 @@
     ],
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
-      "source": "https://goodwillprojects.com.au/events/",
-      "photoStatus": "No verified photo"
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://goodwillprojects.com.au/events/redcliffe-christmas-twilight-market/",
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -2276,7 +2290,7 @@
     "description": "Free community carols, 4–8pm, with family activities and Santa.",
     "price": 0,
     "url": "https://www.moretonbay.qld.gov.au/Events/Redcliffe-Peninsula-Christmas-Carols",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "2026 event-specific listing located; published details may need final confirmation",
     "photo": "https://www.moretonbay.qld.gov.au/files/assets/public/v/1/events/redcliffe-xmas-roving.jpg?w=1200",
     "postcode": "4019",
     "lat": -27.2488204,
@@ -2286,7 +2300,7 @@
     "photoSource": "https://www.moretonbay.qld.gov.au/Events/Redcliffe-Peninsula-Christmas-Carols",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "2026 event-specific listing located; published details may need final confirmation",
       "source": "https://www.moretonbay.qld.gov.au/Events/Redcliffe-Peninsula-Christmas-Carols",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -2350,15 +2364,15 @@
     "lat": -27.62,
     "lon": 152.97,
     "price": 0,
-    "summary": "Active festive games for ages 4–17, 1.30–3.30pm.",
-    "description": "Active festive games for ages 4–17, 1.30–3.30pm.",
-    "url": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/about-council/documents/living-in-brisbane-december-2026-south.pdf",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "summary": "Free active Christmas games for ages 4–17, 14 Dec, 1:30–3:30pm. Check booking requirements.",
+    "description": "Free active Christmas games for ages 4–17, 14 Dec, 1:30–3:30pm. Check booking requirements.",
+    "url": "https://www.brisbane.qld.gov.au/events/fast-fun-and-funky-christmas/201594562",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
-      "source": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/about-council/documents/living-in-brisbane-december-2026-south.pdf",
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://www.brisbane.qld.gov.au/events/fast-fun-and-funky-christmas/201594562",
       "photoStatus": "No verified photo"
     }
   },
@@ -2367,22 +2381,22 @@
     "name": "Santa Visits Yamanto Central",
     "category": "Family",
     "start": "2026-12-14",
-    "end": "2026-12-26",
+    "end": "2026-12-24",
     "location": "Yamanto Central",
-    "description": "Festive workshops and Santa; check sessions.",
+    "description": "Meet Santa at Yamanto Central, 14–24 Dec, 10am–2pm daily. Check photo booking and pricing on the centre page.",
     "price": null,
-    "url": "https://www.ipswich.qld.gov.au/News-Articles-Folder/2026/Your-guide-to-Christmas-in-Ipswich-2026-Division-3",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "url": "https://yamantocentral.com.au/portfolio-item/santa-2026/",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4305",
     "lat": -27.616,
     "lon": 152.76,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A family Christmas activity at Yamanto Central. Festive workshops and Santa; check sessions.",
+    "summary": "Meet Santa at Yamanto Central, 14–24 Dec, 10am–2pm daily. Check photo booking and pricing on the centre page.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
-      "source": "https://www.ipswich.qld.gov.au/News-Articles-Folder/2026/Your-guide-to-Christmas-in-Ipswich-2026-Division-3",
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://yamantocentral.com.au/portfolio-item/santa-2026/",
       "photoStatus": "No verified photo"
     }
   },
@@ -2392,21 +2406,21 @@
     "category": "Shows",
     "start": "2026-12-15",
     "end": "2026-12-20",
-    "price": 62,
-    "summary": "Comedy and festive music at Cremorne Theatre, 15–20 December. $62 plus $7.50 transaction fee.",
-    "description": "Seasonal comedy and music performance; check ticket details.",
+    "price": 54,
+    "summary": "Comedy and festive music at QPAC Cremorne Theatre, 15–20 Dec. $54–$62 plus $7.50 fee; 90 minutes. Check individual performances.",
+    "description": "Comedy and festive music at QPAC Cremorne Theatre, 15–20 Dec. $54–$62 plus $7.50 fee; 90 minutes. Check individual performances.",
     "url": "https://qpac.com.au/whats-on/2026/a-cracker-kransky-christmas",
     "location": "South Bank, South Brisbane",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6a7b555ca15b71d965cb819c_942d3bf88c76d7d7c6c24fb84c100084.avif",
     "photoSource": "https://www.visitsouthbank.com.au/events/a-cracker-kransky-christmas",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://qpac.com.au/whats-on/2026/a-cracker-kransky-christmas",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -2541,20 +2555,20 @@
     "start": "2026-12-17",
     "end": "2026-12-17",
     "location": "Rydges South Bank",
-    "description": "Rooftop Christmas celebration.",
+    "description": "Rooftop Christmas party at Rydges South Bank, 17 Dec, 6pm–midnight; published ticket price from $260.73. Book ahead.",
     "url": "https://www.visitsouthbank.com.au/events/sleigh-the-skyline--rooftop-christmas-party-at-rydges-south-bank",
-    "price": null,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "price": 260.73,
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6ac587805143d6d380d84542_c4e5af9f94056b9a34e96456dec46a44.avif",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A festive dining experience at Rydges South Bank. Rooftop Christmas celebration.",
+    "summary": "Rooftop Christmas party at Rydges South Bank, 17 Dec, 6pm–midnight; published ticket price from $260.73. Book ahead.",
     "photoSource": "https://www.visitsouthbank.com.au/events/sleigh-the-skyline--rooftop-christmas-party-at-rydges-south-bank",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.visitsouthbank.com.au/events/sleigh-the-skyline--rooftop-christmas-party-at-rydges-south-bank",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -2569,7 +2583,7 @@
     "description": "18 Dec 9am–9pm; 21–23 Dec 9am–7pm; Christmas Eve 9am–5.30pm. Individual stores vary.",
     "url": "https://www.uptownbrisbane.com.au/opening-hours",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Official centre hours page reviewed; confirm individual holiday hours before visiting",
     "photo": "",
     "postcode": "4000",
     "lat": -27.47,
@@ -2578,7 +2592,7 @@
     "summary": "A Christmas shopping opportunity at Queen Street Mall, Brisbane. 18 Dec 9am–9pm; 21–23 Dec 9am–7pm; Christmas Eve 9am–5.30pm. Individual stores vary.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Official centre hours page reviewed; confirm individual holiday hours before visiting",
       "source": "https://www.uptownbrisbane.com.au/opening-hours",
       "photoStatus": "No verified photo"
     }
@@ -2594,16 +2608,16 @@
     "lat": -27.62,
     "lon": 153.09,
     "price": 0,
-    "summary": "Festive Bush Babies rhyme time, 9.30–10am.",
-    "description": "Festive Bush Babies rhyme time, 9.30–10am.",
-    "url": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/about-council/documents/living-in-brisbane-december-2026-south.pdf",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
-    "photo": "",
+    "summary": "Free festive outdoor rhymes for babies aged 0–1, accompanied by an adult, 18 Dec 9:30–10am at Karawatha Forest Discovery Centre. No booking; weather dependent.",
+    "description": "Free festive outdoor rhymes for babies aged 0–1, accompanied by an adult, 18 Dec 9:30–10am at Karawatha Forest Discovery Centre. No booking; weather dependent.",
+    "url": "https://www.brisbane.qld.gov.au/events/12-days-of-christmas-bush-babies-rhymetime/209447751",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://www.brisbane.qld.gov.au/content/brisbanecitycouncil/home/events/12-days-of-christmas-bush-babies-rhymetime/209447751/images/DgAPA8u9LQsKkYG4OP8y5iZ7.jpg",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
-      "source": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/about-council/documents/living-in-brisbane-december-2026-south.pdf",
-      "photoStatus": "No verified photo"
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://www.brisbane.qld.gov.au/events/12-days-of-christmas-bush-babies-rhymetime/209447751",
+      "photoStatus": "Organiser-linked image retrieved and visually checked"
     }
   },
   {
@@ -2693,7 +2707,7 @@
     "description": "Extended Christmas trading; Christmas Eve 9am–6pm. Check individual stores.",
     "url": "https://hyperdomeshopping.com.au/whats-on/christmas-trading-hours/",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4129",
     "lat": -27.69,
@@ -2702,7 +2716,7 @@
     "summary": "A Christmas shopping opportunity at Loganholme. Extended Christmas trading; Christmas Eve 9am–6pm. Check individual stores.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://hyperdomeshopping.com.au/whats-on/christmas-trading-hours/",
       "photoStatus": "No verified photo"
     }
@@ -2717,7 +2731,7 @@
     "description": "Coach tour with supper, 6:30–9pm; arrive 6:15pm at Tulmur Place. Bookings essential; non-refundable.",
     "price": null,
     "url": "https://www.visitipswich.com.au/ipswich-christmas-lights-tours",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4305",
     "lat": -27.616,
@@ -2726,7 +2740,7 @@
     "summary": "Coach tour with supper, 6:30–9pm; arrive 6:15pm at Tulmur Place. Bookings essential; non-refundable.",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.visitipswich.com.au/ipswich-christmas-lights-tours",
       "photoStatus": "No verified photo"
     }
@@ -2741,7 +2755,7 @@
     "description": "Extended festive trading; see published centre schedule.",
     "url": "https://www.queensplaza.com.au/news/extended-trading-hours-26",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4000",
     "lat": -27.47,
@@ -2750,7 +2764,7 @@
     "summary": "A Christmas shopping opportunity at QueensPlaza, Brisbane. Extended festive trading; see published centre schedule.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.queensplaza.com.au/news/extended-trading-hours-26",
       "photoStatus": "No verified photo"
     }
@@ -2762,20 +2776,20 @@
     "start": "2026-12-18",
     "end": "2026-12-19",
     "location": "QPAC, South Brisbane",
-    "description": "Festive stage concert.",
+    "description": "Festive concert at QPAC Concert Hall, 18 and 19 Dec, 2pm and 7pm. $79–$89 plus $7.90 transaction fee.",
     "url": "https://qpac.com.au/whats-on/2026/spirit-of-christmas",
     "price": 79,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://kidsonthecoast.com.au/wp-content/uploads/2026/10/1014_qpac_spiritofchristmas_hero.jpg",
     "postcode": "4101",
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Festive concert at QPAC Concert Hall, tickets $79–$89 plus $7.90 transaction fee.",
+    "summary": "Festive concert at QPAC Concert Hall, 18 and 19 Dec, 2pm and 7pm. $79–$89 plus $7.90 transaction fee.",
     "photoSource": "https://kidsonthecoast.com.au/guides/christmas-events-for-kids-and-families-in-brisbane-2026/",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://qpac.com.au/whats-on/2026/spirit-of-christmas",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -2784,24 +2798,24 @@
     "id": "shopping-carindale",
     "name": "Westfield Carindale Christmas shopping",
     "category": "Shopping",
-    "start": "2026-12-18",
+    "start": "2026-12-14",
     "end": "2026-12-24",
     "location": "Carindale, Brisbane",
-    "description": "Extended trading is legally permitted 18–23 December until midnight; this is not a confirmed centre schedule. Check the centre before visiting.",
-    "url": "https://www.westfield.com.au/carindale/opening-hours",
+    "description": "Centre hours: 14–16 Dec 9am–7pm; 17 Dec 9am–10pm; 18 Dec 9am–7pm; 19–20 Dec 9am–6pm; 21 Dec 9am–9pm; 22–23 Dec 9am–midnight; 24 Dec 8am–6pm. Individual stores vary.",
+    "url": "https://www.westfield.com.au/carindale/news/1a2D6kNYVXtu7lWC7u8FyV/christmas-opening-hours",
     "source": "https://www.business.qld.gov.au/running-business/marketing-sales/trading-hours/hours/christmas",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4152",
     "lat": -27.49,
     "lon": 153.1,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A Christmas shopping opportunity at Carindale, Brisbane. Extended trading is legally permitted 18–23 December until midnight; this is not a confirmed centre schedule. Check the centre before visiting.",
+    "summary": "Centre hours: 14–16 Dec 9am–7pm; 17 Dec 9am–10pm; 18 Dec 9am–7pm; 19–20 Dec 9am–6pm; 21 Dec 9am–9pm; 22–23 Dec 9am–midnight; 24 Dec 8am–6pm. Individual stores vary.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
-      "source": "https://www.westfield.com.au/carindale/opening-hours",
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://www.westfield.com.au/carindale/news/1a2D6kNYVXtu7lWC7u8FyV/christmas-opening-hours",
       "photoStatus": "No verified photo"
     }
   },
@@ -2809,24 +2823,24 @@
     "id": "shopping-chermside",
     "name": "Westfield Chermside Christmas shopping",
     "category": "Shopping",
-    "start": "2026-12-18",
+    "start": "2026-12-14",
     "end": "2026-12-24",
     "location": "Chermside, Brisbane",
-    "description": "Overnight trading is legally permitted 23–24 December, until 6pm Christmas Eve. Actual centre and store hours require confirmation.",
-    "url": "https://www.westfield.com.au/chermside/opening-hours",
+    "description": "Centre hours: 14–16 Dec 9am–7pm; 17 Dec 9am–10pm; 18 Dec 9am–7pm; 19–20 Dec 9am–6pm; 21 Dec 9am–9pm; 22–23 Dec 9am–midnight; 24 Dec 8am–6pm. Individual stores vary.",
+    "url": "https://www.westfield.com.au/chermside/news/2wQ5yYLvRg461D7K9b7XtA/christmas-opening-hours",
     "source": "https://www.business.qld.gov.au/running-business/marketing-sales/trading-hours/hours/christmas",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4032",
     "lat": -27.385,
     "lon": 153.033,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A Christmas shopping opportunity at Chermside, Brisbane. Overnight trading is legally permitted 23–24 December, until 6pm Christmas Eve. Actual centre and store hours require confirmation.",
+    "summary": "Centre hours: 14–16 Dec 9am–7pm; 17 Dec 9am–10pm; 18 Dec 9am–7pm; 19–20 Dec 9am–6pm; 21 Dec 9am–9pm; 22–23 Dec 9am–midnight; 24 Dec 8am–6pm. Individual stores vary.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
-      "source": "https://www.westfield.com.au/chermside/opening-hours",
+      "status": "Event-specific official source checked; published details recorded",
+      "source": "https://www.westfield.com.au/chermside/news/2wQ5yYLvRg461D7K9b7XtA/christmas-opening-hours",
       "photoStatus": "No verified photo"
     }
   },
@@ -2837,20 +2851,20 @@
     "start": "2026-12-14",
     "end": "2026-12-24",
     "location": "Upper Mount Gravatt, Brisbane",
-    "description": "14–16 and 18 Dec 9am–7pm; 17 Dec 9am–10pm; 19–20 Dec 9am–6pm; 21 Dec 9am–9pm; 22–23 Dec 9am–midnight; 24 Dec 8am–6pm. Individual stores vary.",
+    "description": "Centre hours: 14–16 Dec 9am–7pm; 17 Dec 9am–10pm; 18 Dec 9am–7pm; 19–20 Dec 9am–6pm; 21 Dec 9am–9pm; 22–23 Dec 9am–midnight; 24 Dec 8am–6pm. Individual stores vary.",
     "url": "https://www.westfield.com.au/mtgravatt/news/gzRflQlmrz7hqiQnUI2m6/christmas-opening-hours",
     "source": "https://www.business.qld.gov.au/running-business/marketing-sales/trading-hours/hours/christmas",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4122",
     "lat": -27.56,
     "lon": 153.08,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Midnight shopping on 22 and 23 December.",
+    "summary": "Centre hours: 14–16 Dec 9am–7pm; 17 Dec 9am–10pm; 18 Dec 9am–7pm; 19–20 Dec 9am–6pm; 21 Dec 9am–9pm; 22–23 Dec 9am–midnight; 24 Dec 8am–6pm. Individual stores vary.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.westfield.com.au/mtgravatt/news/gzRflQlmrz7hqiQnUI2m6/christmas-opening-hours",
       "photoStatus": "No verified photo"
     }
@@ -2862,20 +2876,20 @@
     "start": "2026-12-17",
     "end": "2026-12-24",
     "location": "North Lakes, Queensland",
-    "description": "Extended hours: 17 Dec 9am–9pm; 18 Dec 9am–5:30pm; 19–21 Dec 9am–6pm; 22–23 Dec 9am–9pm; 24 Dec 8am–6pm. Individual stores vary.",
+    "description": "17 Dec 9am–9pm; 18 Dec 9am–5:30pm; 19–21 Dec 9am–6pm; 22–23 Dec 9am–9pm; 24 Dec 8am–6pm. Individual stores vary.",
     "url": "https://www.westfield.com.au/northlakes/news/1TSrVUOevvBrQKTgpro6tf/christmas-opening-hours",
     "source": "https://www.business.qld.gov.au/running-business/marketing-sales/trading-hours/hours/christmas",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4509",
     "lat": -27.24,
     "lon": 153.02,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Late shopping until 9pm on 17, 22 and 23 December.",
+    "summary": "17 Dec 9am–9pm; 18 Dec 9am–5:30pm; 19–21 Dec 9am–6pm; 22–23 Dec 9am–9pm; 24 Dec 8am–6pm. Individual stores vary.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.westfield.com.au/northlakes/news/1TSrVUOevvBrQKTgpro6tf/christmas-opening-hours",
       "photoStatus": "No verified photo"
     }
@@ -2936,19 +2950,19 @@
     "start": "2026-12-18",
     "end": "2026-12-20",
     "location": "Brisbane Powerhouse",
-    "description": "Youth ballet production of The Nutcracker at Brisbane Powerhouse; check individual performance times.",
+    "description": "The Nutcracker at Brisbane Powerhouse, 18 Dec 6:30pm; 19 Dec 11am, 1pm, 3pm; 20 Dec 11am, 1pm. Adults $55, child/concession $45 plus $7.20 fee. One hour, all ages.",
     "url": "https://brisbanepowerhouse.org/events/brisbane-city-youth-ballet/",
-    "price": null,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "price": 55,
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4005",
     "lat": -27.467,
     "lon": 153.047,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "Youth ballet production of The Nutcracker at Brisbane Powerhouse; check individual performance times.",
+    "summary": "The Nutcracker at Brisbane Powerhouse, 18 Dec 6:30pm; 19 Dec 11am, 1pm, 3pm; 20 Dec 11am, 1pm. Adults $55, child/concession $45 plus $7.20 fee. One hour, all ages.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://brisbanepowerhouse.org/events/brisbane-city-youth-ballet/",
       "photoStatus": "No verified photo"
     }
@@ -3035,7 +3049,7 @@
     "description": "Free community carols, 4–8pm, with family activities and Santa.",
     "url": "https://www.moretonbay.qld.gov.au/Events/Pine-Rivers-Christmas-Carols",
     "price": 0,
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "2026 event-specific listing located; published details may need final confirmation",
     "photo": "https://www.moretonbay.qld.gov.au/files/assets/public/v/1/events/pine-rivers-carols-fireworks.png?w=1200",
     "summary": "Free festive entertainment from 4–8pm.",
     "postcode": "4500",
@@ -3045,7 +3059,7 @@
     "geoAccuracy": "Council venue coordinates",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "2026 event-specific listing located; published details may need final confirmation",
       "source": "https://www.moretonbay.qld.gov.au/Events/Pine-Rivers-Christmas-Carols",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -3101,23 +3115,23 @@
     "id": "orion-twilight-christmas-markets",
     "name": "Orion Twilight Christmas Markets",
     "category": "Markets",
-    "start": "2026-12-23",
+    "start": "2026-12-22",
     "end": "2026-12-23",
     "location": "Orion Springfield Central",
-    "description": "Last-minute festive gifts.",
+    "description": "Orion Springfield Central advertises Christmas twilight markets 22–23 Dec; other 2026 listings specify 23 Dec. Check the centre's market listing for exact sessions.",
     "price": null,
-    "url": "https://www.ipswich.qld.gov.au/News-Articles-Folder/2026/No-silent-nights-with-packed-Christmas-in-Ipswich-program",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "url": "https://www.orionspringfieldcentral.com.au/christmas",
+    "verification": "Official centre programme found; dates conflict with other current listings",
     "photo": "",
     "postcode": "4300",
     "lat": -27.67,
     "lon": 152.9,
     "geoAccuracy": "Approximate suburb centre",
-    "summary": "A Christmas market at Orion Springfield Central. Last-minute festive gifts.",
+    "summary": "Orion Springfield Central advertises Christmas twilight markets 22–23 Dec; other 2026 listings specify 23 Dec. Check the centre's market listing for exact sessions.",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
-      "source": "https://www.ipswich.qld.gov.au/News-Articles-Folder/2026/No-silent-nights-with-packed-Christmas-in-Ipswich-program",
+      "status": "Official centre programme found; dates conflict with other current listings",
+      "source": "https://www.orionspringfieldcentral.com.au/christmas",
       "photoStatus": "No verified photo"
     }
   },
@@ -3136,12 +3150,12 @@
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6aec15c8408e7557b389cb4f_Naga%20thai%20christmas.avif",
     "photoSource": "https://www.visitsouthbank.com.au/events/christmas-day-at-naga-thai",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.visitsouthbank.com.au/events/christmas-day-at-naga-thai",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -3161,12 +3175,12 @@
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "2026 programme corroborates event; individual fields or link not fully rechecked",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6acc82cad5d0de779714310c_Popolo%20web.avif",
     "photoSource": "https://www.visitsouthbank.com.au/events/christmas-day-at-popolo",
     "audit": {
       "date": "2026-12-02",
-      "status": "2026 programme corroborates event; individual fields or link not fully rechecked",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.visitsouthbank.com.au/events/christmas-day-at-popolo",
       "photoStatus": "Existing source image URL; visual and loading verification outstanding"
     }
@@ -3186,13 +3200,13 @@
     "lat": -27.48,
     "lon": 153.019,
     "geoAccuracy": "Approximate suburb centre",
-    "verification": "Event-specific source located",
-    "photo": "",
+    "verification": "Event-specific official source checked; published details recorded",
+    "photo": "https://cdn.prod.website-files.com/67ff2964fea76d18d65f3316/6aec166c2dc992dcbb772ea3_RQF%20comp%202.avif",
     "audit": {
       "date": "2026-12-02",
-      "status": "Event-specific source located",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.visitsouthbank.com.au/events/christmas-at-river-quay-fish",
-      "photoStatus": "No verified photo"
+      "photoStatus": "Organiser-linked image URL; render not independently verified"
     }
   },
   {
@@ -3451,16 +3465,16 @@
     "end": "2026-12-25",
     "summary": "6.30–10pm. Walk-through.",
     "description": "6.30–10pm. Walk-through.",
-    "url": "https://christmaslight.app/",
+    "url": "https://brisbanekids.com.au/christmas-lights-city-of-logan/",
     "price": 0,
     "category": "Lights",
     "lightType": "Residential display",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "2026 directory identifies display; owner dates and hours not independently verified",
     "photo": "",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
-      "source": "https://christmaslight.app/",
+      "status": "2026 directory identifies display; owner dates and hours not independently verified",
+      "source": "https://brisbanekids.com.au/christmas-lights-city-of-logan/",
       "photoStatus": "No verified photo"
     }
   },
@@ -3551,11 +3565,11 @@
     "price": 0,
     "category": "Lights",
     "lightType": "Residential display",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "2026 directory identifies display; owner dates and hours not independently verified",
     "photo": "",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "2026 directory identifies display; owner dates and hours not independently verified",
       "source": "https://brisbanekids.com.au/christmas-lights-city-of-logan/",
       "photoStatus": "No verified photo"
     }
@@ -3575,11 +3589,11 @@
     "price": 0,
     "category": "Lights",
     "lightType": "Residential display",
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "2026 directory identifies display; owner dates and hours not independently verified",
     "photo": "",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "2026 directory identifies display; owner dates and hours not independently verified",
       "source": "https://brisbanekids.com.au/christmas-lights-city-of-logan/",
       "photoStatus": "No verified photo"
     }
@@ -3594,14 +3608,14 @@
     "description": "6–10pm nightly; timed entry from 6:30pm, last admission 9pm. $5 Mon–Thu, $10 Fri–Sun plus fees. Online booking essential.",
     "url": "https://www.redland.qld.gov.au/News-events-and-have-your-say/Events-and-whats-on/Christmas-on-Redlands-Coast/Redlands-Coast-Enchanted-Christmas-Garden",
     "price": 5,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Council 2026 dates corroborated; booking price and session details should be checked before purchase",
     "photo": "",
     "postcode": "4157",
     "summary": "6–10pm nightly; timed entry from 6:30pm, last admission 9pm. $5 Mon–Thu, $10 Fri–Sun plus fees. Online booking essential.",
     "lightType": "Public display",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Council 2026 dates corroborated; booking price and session details should be checked before purchase",
       "source": "https://www.redland.qld.gov.au/News-events-and-have-your-say/Events-and-whats-on/Christmas-on-Redlands-Coast/Redlands-Coast-Enchanted-Christmas-Garden",
       "photoStatus": "No verified photo"
     }
@@ -3613,17 +3627,17 @@
     "start": "2026-12-09",
     "end": "2026-12-11",
     "location": "Bridgeman Baptist Community Church, 379 Albany Creek Road, Bridgeman Downs",
-    "description": "5:30–9pm nightly. Free entry, light tunnel, shows and markets. Food and rides extra; rides pass $15 per child per night.",
+    "description": "Free Christmas lights festival 9–11 Dec, 5:30–9pm nightly, with light tunnel, shows at 6, 7 and 8pm, and markets. Food and rides extra.",
     "url": "https://www.bridgeman.org.au/lights",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific official source checked; published details recorded",
     "photo": "",
     "postcode": "4035",
-    "summary": "5:30–9pm nightly. Free entry, light tunnel, shows and markets. Food and rides extra; rides pass $15 per child per night.",
+    "summary": "Free Christmas lights festival 9–11 Dec, 5:30–9pm nightly, with light tunnel, shows at 6, 7 and 8pm, and markets. Food and rides extra.",
     "lightType": "Public display",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific official source checked; published details recorded",
       "source": "https://www.bridgeman.org.au/lights",
       "photoStatus": "No verified photo"
     }
@@ -3638,13 +3652,13 @@
     "description": "6:30–8pm. Free carols and fireworks.",
     "url": "https://keen.social/events/xbpLR7",
     "price": 0,
-    "verification": "External verification incomplete; existing details retained as unconfirmed",
+    "verification": "Event-specific dated secondary listing checked; organiser confirmation not obtained",
     "photo": "",
     "postcode": "4511",
     "summary": "6:30–8pm. Free carols and fireworks.",
     "audit": {
       "date": "2026-12-02",
-      "status": "External verification incomplete; existing details retained as unconfirmed",
+      "status": "Event-specific dated secondary listing checked; organiser confirmation not obtained",
       "source": "https://keen.social/events/xbpLR7",
       "photoStatus": "No verified photo"
     }
